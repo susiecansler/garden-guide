@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+/* Warm and earthy rather than clinical — this is a gardening app, not a dashboard.
+   Colour does real work here: "do this now" vs "coming up" is the core insight of the
+   product, so it gets the strongest visual distinction on the page. */
+:root {
+  --paper: #faf8f3;
+  --card: #ffffff;
+  --ink: #1f2a24;
+  --muted: #5c6b62;
+  --forest: #2d5f3f;
+  --sage: #6b8f71;
+  --clay: #b5654a;
+  --line: #e6e0d4;
+  --soon-bg: #f3efe4;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #141715;
+    --card: #1c211d;
+    --ink: #e8e6df;
+    --muted: #9aa89f;
+    --forest: #7fb08d;
+    --sage: #8fae95;
+    --clay: #d98d70;
+    --line: #2c332e;
+    --soon-bg: #232821;
+  }
+}
+
+@theme inline {
+  --color-paper: var(--paper);
+  --color-card: var(--card);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-forest: var(--forest);
+  --color-sage: var(--sage);
+  --color-clay: var(--clay);
+  --color-line: var(--line);
+  --color-soon: var(--soon-bg);
+  --font-serif: Georgia, "Iowan Old Style", "Palatino Linotype", serif;
+}
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* The goal picker is radio inputs styled as cards, so it works without JavaScript. */
+.goal-card:has(input:checked) {
+  border-color: var(--forest);
+  background: var(--forest);
+  color: var(--paper);
+}
+
+.goal-card:has(input:checked) .goal-desc {
+  color: color-mix(in srgb, var(--paper) 78%, transparent);
+}
+
+.goal-card:has(input:focus-visible) {
+  outline: 2px solid var(--clay);
+  outline-offset: 2px;
+}

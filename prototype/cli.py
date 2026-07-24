@@ -31,7 +31,7 @@ def print_rec(n: int, rec) -> None:
     print(f"   When   {rec.when}")
     print(f"   Why    {rec.why}")
     for note in rec.notes:
-        print(f"          {note}")
+        print(f"   Note   {note}")
     print("   How    " + f"\n{' ' * 10}".join(rec.how))
     print(f"   Effort {rec.difficulty}")
 

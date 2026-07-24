@@ -16,7 +16,8 @@ from pathlib import Path
 
 from garden_clock import GardenClock
 
-DATA_DIR = Path(__file__).parent / "data"
+# Shared with the web app (lib/engine.ts) so the two can't drift apart.
+DATA_DIR = Path(__file__).parent.parent / "data"
 
 # How far ahead we'll surface a not-yet-open planting window.
 HORIZON_DAYS = 45
@@ -351,20 +352,23 @@ def recommend_weed_actions(
             if remaining <= 21:
                 when += f" - about {remaining} days left"
 
-            how = [w["instruction"], f"How to spot it: {weed['id_hints']}"]
+            # Identification and the label caveat are context, not steps - keeping them
+            # out of the numbered list so "How to spot it" doesn't read as an action.
+            notes = [f"How to spot it: {weed['id_hints']}"]
             if w["method_type"] == "chemical":
-                how.append(LABEL_NOTE)
+                notes.append(LABEL_NOTE)
 
             recs.append(
                 Rec(
                     what=f"{weed['name']}: {w['label'].lower()}",
                     when=when,
                     why=weed["key_fact"],
-                    how=how,
+                    how=[w["instruction"]],
                     difficulty="Easy" if w["effectiveness"] >= 0.7 else "Moderate",
                     score=w["effectiveness"],
                     status="open",
                     category=weed["type"],
+                    notes=notes,
                 )
             )
         elif upcoming:

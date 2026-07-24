@@ -39,23 +39,48 @@ to use this. They just type their zip code.
 - **Show the reasoning briefly.** One line of why builds trust.
 - **Photos are a shortcut, never a requirement.** Everything works without them.
 
+## Run it
+
+```bash
+npm install
+npm run dev
+```
+
+Then open [localhost:3000](http://localhost:3000). No API keys or environment variables
+needed — the recommendation engine is pure code with no external calls.
+
+## How it's put together
+
+| Path | What's there |
+|---|---|
+| `app/` | Next.js App Router UI. The form is a plain GET, so results render server-side and every answer is a shareable URL. |
+| `lib/` | The recommendation engine — garden clock, filters, scoring, both engines. |
+| `data/` | Plant and weed datasets. **Shared** by the app and the Python prototype so they can't drift. |
+| `prototype/` | The original stdlib-Python implementation, kept as the reference. Fast to iterate on with zero API cost. |
+| `docs/` | Design spec, data sourcing, and cost analysis. |
+
+The two implementations are kept byte-for-byte identical in output — a change to one
+should be mirrored in the other.
+
 ## Status
 
-Early — repo just created. Nothing built yet.
+Working end to end for the planting and weed engines. No photo upload yet.
 
 ## Roadmap
 
-- [ ] Decide the tech stack
-- [ ] Zip code → hardiness zone + frost dates lookup
-- [ ] Goal picker UI
-- [ ] Existing-plants input
-- [ ] Recommendation engine (rules first, smarter later)
+- [x] Decide the tech stack — Next.js + TypeScript, deployed on Vercel
+- [x] Zip code → hardiness zone + frost dates lookup
+- [x] Goal picker UI
+- [x] Existing-plants input
+- [x] Recommendation engine (rules first, smarter later)
+- [x] Results page with next steps
+- [ ] Real zone and frost data for all ~41,000 US zip codes (currently 15)
+- [ ] Expand the plant dataset past 22 — regional gaps are the biggest one
 - [ ] Photo upload + plant/weed identification
-- [ ] Results page with next steps
+- [ ] LLM pass to turn structured recommendations into warmer prose
 
 ## Open questions
 
-- Where does the plant data come from? (USDA, a public dataset, or hand-curated to start?)
 - Web-only, or does this eventually want to be a phone app? Photos push toward mobile.
 - Does it need accounts and saved gardens, or is each visit standalone?
 - Is photo identification an off-the-shelf API or something we build?
