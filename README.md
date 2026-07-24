@@ -3,6 +3,18 @@
 An interactive web app that gives gardeners plain-language, personalized advice on what to
 plant next — and what to do about what they already have.
 
+> ### ⚠️ Early prototype — do not garden by this yet
+>
+> The plant and weed data in `data/` is **hand-entered and has not been verified against
+> any horticultural source.** The planting dates are plausible, not checked. Following them
+> could cost you a growing season.
+>
+> Exact hardiness-zone data currently exists for **15 zip codes**. Every other zip falls
+> back to a rough regional estimate.
+>
+> This repo is public so the approach can be looked at and picked apart — not because the
+> advice is ready to act on.
+
 ## The idea
 
 Gardening advice online is either too generic ("plant tomatoes in spring!") or too technical
