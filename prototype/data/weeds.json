@@ -1,0 +1,195 @@
+{
+  "_comment": "SEED DATA - hand-entered, UNVERIFIED. Control windows are offsets in days from a frost date. 'effectiveness' is how well the method works during that window (0-1) and is the main thing that gets ranked.",
+  "weeds": [
+    {
+      "id": "crabgrass",
+      "name": "Crabgrass",
+      "scientific_name": "Digitaria",
+      "type": "summer_annual",
+      "id_hints": "Low, spreading clumps that radiate out flat like a star. Wider, lighter-green blades than lawn grass.",
+      "key_fact": "It dies on its own at first frost. Everything you do is about stopping the seeds it already dropped.",
+      "control_windows": [
+        {
+          "method": "pre_emergent",
+          "start": { "ref": "last_frost", "offset_days": -35 },
+          "end": { "ref": "last_frost", "offset_days": 10 },
+          "effectiveness": 0.95,
+          "label": "Apply pre-emergent",
+          "instruction": "Apply before soil reaches 55F. Once you can see crabgrass, this window has closed for the year."
+        },
+        {
+          "method": "hand_pull",
+          "start": { "ref": "last_frost", "offset_days": 10 },
+          "end": { "ref": "first_frost", "offset_days": -70 },
+          "effectiveness": 0.6,
+          "label": "Pull young plants",
+          "instruction": "Pull while plants are small and the soil is damp. The whole clump lifts if you get it early."
+        },
+        {
+          "method": "prevent_seed",
+          "start": { "ref": "first_frost", "offset_days": -70 },
+          "end": { "ref": "first_frost", "offset_days": -10 },
+          "effectiveness": 0.75,
+          "label": "Cut off the seed heads",
+          "instruction": "Killing the plant no longer matters much. Removing seed heads before they drop is what decides next summer."
+        }
+      ]
+    },
+    {
+      "id": "dandelion",
+      "name": "Dandelion",
+      "scientific_name": "Taraxacum officinale",
+      "type": "perennial_broadleaf",
+      "id_hints": "Jagged-toothed leaves in a flat rosette, single yellow flower per hollow stem, milky sap.",
+      "key_fact": "Fall treatment works far better than spring, because the plant is pulling resources down into its taproot.",
+      "control_windows": [
+        {
+          "method": "fall_treatment",
+          "start": { "ref": "first_frost", "offset_days": -75 },
+          "end": { "ref": "first_frost", "offset_days": -10 },
+          "effectiveness": 0.9,
+          "label": "Treat or dig now",
+          "instruction": "This is the single best window of the year. The plant carries whatever you apply straight down to the root."
+        },
+        {
+          "method": "dig_taproot",
+          "start": { "ref": "last_frost", "offset_days": -20 },
+          "end": { "ref": "first_frost", "offset_days": -75 },
+          "effectiveness": 0.45,
+          "label": "Dig out the taproot",
+          "instruction": "Dig when soil is soft after rain. Any root fragment left behind regrows, so get the full 6-10 inches."
+        }
+      ]
+    },
+    {
+      "id": "creeping_charlie",
+      "name": "Creeping Charlie",
+      "scientific_name": "Glechoma hederacea",
+      "type": "perennial_broadleaf",
+      "id_hints": "Scalloped round leaves on square stems that creep flat along the ground. Minty smell when crushed.",
+      "key_fact": "It roots at every node it touches, so pulling a strand usually leaves a dozen new plants behind.",
+      "control_windows": [
+        {
+          "method": "fall_treatment",
+          "start": { "ref": "first_frost", "offset_days": -70 },
+          "end": { "ref": "first_frost", "offset_days": -10 },
+          "effectiveness": 0.85,
+          "label": "Treat now, before frost",
+          "instruction": "Fall is by far the most effective time. Spring treatment mostly burns back the top and it returns."
+        },
+        {
+          "method": "smother",
+          "start": { "ref": "last_frost", "offset_days": 0 },
+          "end": { "ref": "first_frost", "offset_days": -70 },
+          "effectiveness": 0.5,
+          "label": "Smother the patch",
+          "instruction": "Cover with cardboard and mulch for a full season. Slower than treating, but it works without chemicals."
+        }
+      ]
+    },
+    {
+      "id": "chickweed",
+      "name": "Common chickweed",
+      "scientific_name": "Stellaria media",
+      "type": "winter_annual",
+      "id_hints": "Small teardrop leaves, tiny white star flowers, and a single line of fine hairs running along the stem.",
+      "key_fact": "It germinates in fall, not spring. By the time you notice it in March, it's already setting seed.",
+      "control_windows": [
+        {
+          "method": "fall_prevention",
+          "start": { "ref": "first_frost", "offset_days": -50 },
+          "end": { "ref": "first_frost", "offset_days": 30 },
+          "effectiveness": 0.85,
+          "label": "Mulch or pre-emergent now",
+          "instruction": "Act as it germinates in fall. Mulch bare soil now and you skip the spring carpet entirely."
+        },
+        {
+          "method": "hand_pull",
+          "start": { "ref": "last_frost", "offset_days": -70 },
+          "end": { "ref": "last_frost", "offset_days": 20 },
+          "effectiveness": 0.55,
+          "label": "Pull before it flowers",
+          "instruction": "Shallow roots make it easy to pull. Get it done before the white flowers open or you've gained nothing."
+        }
+      ]
+    },
+    {
+      "id": "nutsedge",
+      "name": "Yellow nutsedge",
+      "scientific_name": "Cyperus esculentus",
+      "type": "sedge",
+      "id_hints": "Bright yellow-green, stiffly upright, grows noticeably faster than surrounding grass. Stems are triangular, roll one between your fingers.",
+      "key_fact": "Pulling a mature plant snaps off underground tubers, and each one becomes a new plant. Pulling can make it worse.",
+      "control_windows": [
+        {
+          "method": "early_removal",
+          "start": { "ref": "last_frost", "offset_days": 14 },
+          "end": { "ref": "last_frost", "offset_days": 75 },
+          "effectiveness": 0.7,
+          "label": "Remove while still young",
+          "instruction": "Only worth pulling before the plant has 5 or 6 leaves, which is before it forms tubers. After that, treat instead."
+        },
+        {
+          "method": "targeted_treatment",
+          "start": { "ref": "last_frost", "offset_days": 75 },
+          "end": { "ref": "first_frost", "offset_days": -30 },
+          "effectiveness": 0.6,
+          "label": "Use a sedge-specific product",
+          "instruction": "Ordinary broadleaf weed killers do nothing here. It's a sedge, not a grass or a broadleaf, and needs a product that says so."
+        }
+      ]
+    },
+    {
+      "id": "bindweed",
+      "name": "Field bindweed",
+      "scientific_name": "Convolvulus arvensis",
+      "type": "perennial_broadleaf",
+      "id_hints": "Twining vine with arrowhead leaves and small white or pink morning-glory flowers. Climbs anything upright.",
+      "key_fact": "Roots reach 15 feet down and every fragment resprouts. Plan on managing it for years rather than eliminating it.",
+      "control_windows": [
+        {
+          "method": "fall_treatment",
+          "start": { "ref": "first_frost", "offset_days": -70 },
+          "end": { "ref": "first_frost", "offset_days": -14 },
+          "effectiveness": 0.7,
+          "label": "Treat while it moves resources down",
+          "instruction": "Best window of the year, but expect to repeat it for several seasons. There is no one-time fix."
+        },
+        {
+          "method": "persistent_cutting",
+          "start": { "ref": "last_frost", "offset_days": 0 },
+          "end": { "ref": "first_frost", "offset_days": -70 },
+          "effectiveness": 0.4,
+          "label": "Cut it back every two weeks",
+          "instruction": "Never let it leaf out fully. Starving the roots takes a full season but does gradually weaken it."
+        }
+      ]
+    },
+    {
+      "id": "purslane",
+      "name": "Purslane",
+      "scientific_name": "Portulaca oleracea",
+      "type": "summer_annual",
+      "id_hints": "Fat, rubbery, paddle-shaped leaves on reddish stems, growing flat against hot bare soil.",
+      "key_fact": "A pulled plant left lying on the bed will re-root, and can still ripen the seeds it was carrying.",
+      "control_windows": [
+        {
+          "method": "remove_and_bag",
+          "start": { "ref": "last_frost", "offset_days": 20 },
+          "end": { "ref": "first_frost", "offset_days": -15 },
+          "effectiveness": 0.75,
+          "label": "Pull it and take it away",
+          "instruction": "Pull it and remove it from the bed entirely. Do not compost it and do not leave it lying on the soil."
+        },
+        {
+          "method": "mulch",
+          "start": { "ref": "last_frost", "offset_days": 0 },
+          "end": { "ref": "first_frost", "offset_days": -45 },
+          "effectiveness": 0.65,
+          "label": "Mulch the bare soil",
+          "instruction": "It only germinates on hot bare ground. Two inches of mulch prevents nearly all of it."
+        }
+      ]
+    }
+  ]
+}

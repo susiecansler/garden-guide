@@ -1,0 +1,524 @@
+{
+  "_comment": "SEED DATA - hand-entered, UNVERIFIED. Plausible enough to exercise the recommendation logic, but not checked against horticultural sources. Verify against extension-service data before real users see it. Windows are offsets in days from a frost date, never calendar dates.",
+  "plants": [
+    {
+      "id": "spinach",
+      "name": "Spinach",
+      "scientific_name": "Spinacia oleracea",
+      "category": "leafy_green",
+      "type": "annual",
+      "zone_min": 2,
+      "zone_max": 9,
+      "sun": "full_or_part",
+      "days_to_maturity": 40,
+      "frost_tolerant": true,
+      "difficulty": 1,
+      "tags": ["edible", "fast", "productive", "cool_season"],
+      "windows": [
+        { "method": "direct_sow", "start": { "ref": "last_frost", "offset_days": -42 }, "end": { "ref": "last_frost", "offset_days": 14 } },
+        { "method": "direct_sow", "start": { "ref": "first_frost", "offset_days": -70 }, "end": { "ref": "first_frost", "offset_days": -35 } }
+      ],
+      "why": "Fast enough to harvest before frost, and the leaves taste better as weather cools.",
+      "how": [
+        "Rake a shallow bed and break up any clumps",
+        "Sow seeds 1/2 inch deep, about 3 inches apart",
+        "Keep damp until sprouts appear, roughly a week"
+      ]
+    },
+    {
+      "id": "radish",
+      "name": "Radish",
+      "scientific_name": "Raphanus sativus",
+      "category": "root_veg",
+      "type": "annual",
+      "zone_min": 2,
+      "zone_max": 10,
+      "sun": "full_or_part",
+      "days_to_maturity": 25,
+      "frost_tolerant": true,
+      "difficulty": 1,
+      "tags": ["edible", "fast", "cool_season", "beginner_win"],
+      "windows": [
+        { "method": "direct_sow", "start": { "ref": "last_frost", "offset_days": -21 }, "end": { "ref": "last_frost", "offset_days": 35 } },
+        { "method": "direct_sow", "start": { "ref": "first_frost", "offset_days": -60 }, "end": { "ref": "first_frost", "offset_days": -28 } }
+      ],
+      "why": "Ready in under a month. The fastest way to get something out of a new bed.",
+      "how": [
+        "Loosen the top few inches of soil",
+        "Sow seeds 1/2 inch deep, 2 inches apart",
+        "Harvest as soon as the shoulders show, before they turn woody"
+      ]
+    },
+    {
+      "id": "lettuce",
+      "name": "Leaf lettuce",
+      "scientific_name": "Lactuca sativa",
+      "category": "leafy_green",
+      "type": "annual",
+      "zone_min": 4,
+      "zone_max": 9,
+      "sun": "full_or_part",
+      "days_to_maturity": 45,
+      "frost_tolerant": true,
+      "difficulty": 1,
+      "tags": ["edible", "fast", "productive", "cool_season"],
+      "windows": [
+        { "method": "direct_sow", "start": { "ref": "last_frost", "offset_days": -28 }, "end": { "ref": "last_frost", "offset_days": 30 } },
+        { "method": "direct_sow", "start": { "ref": "first_frost", "offset_days": -65 }, "end": { "ref": "first_frost", "offset_days": -30 } }
+      ],
+      "why": "Cut-and-come-again leaves mean one sowing feeds you for weeks.",
+      "how": [
+        "Scatter seeds on the surface and press them in lightly",
+        "Thin to about 6 inches once seedlings have real leaves",
+        "Cut outer leaves and let the center keep growing"
+      ]
+    },
+    {
+      "id": "kale",
+      "name": "Kale",
+      "scientific_name": "Brassica oleracea",
+      "category": "leafy_green",
+      "type": "annual",
+      "zone_min": 3,
+      "zone_max": 9,
+      "sun": "full_or_part",
+      "days_to_maturity": 55,
+      "frost_tolerant": true,
+      "difficulty": 1,
+      "tags": ["edible", "productive", "cool_season"],
+      "windows": [
+        { "method": "direct_sow", "start": { "ref": "last_frost", "offset_days": -28 }, "end": { "ref": "last_frost", "offset_days": 14 } },
+        { "method": "direct_sow", "start": { "ref": "first_frost", "offset_days": -85 }, "end": { "ref": "first_frost", "offset_days": -45 } }
+      ],
+      "why": "Survives hard frost, and the flavor actually sweetens after the first freeze.",
+      "how": [
+        "Sow 1/2 inch deep, then thin plants to 12 inches apart",
+        "Water steadily through warm spells",
+        "Pick outer leaves from the bottom up and leave the crown"
+      ]
+    },
+    {
+      "id": "bush_beans",
+      "name": "Bush beans",
+      "scientific_name": "Phaseolus vulgaris",
+      "category": "legume",
+      "type": "annual",
+      "zone_min": 3,
+      "zone_max": 10,
+      "sun": "full",
+      "days_to_maturity": 52,
+      "frost_tolerant": false,
+      "difficulty": 1,
+      "tags": ["edible", "fast", "productive", "warm_season"],
+      "windows": [
+        { "method": "direct_sow", "start": { "ref": "last_frost", "offset_days": 7 }, "end": { "ref": "first_frost", "offset_days": -65 } }
+      ],
+      "why": "Big seeds, quick sprouting, no transplanting. Hard to get wrong.",
+      "how": [
+        "Sow 1 inch deep and 4 inches apart, directly where they'll grow",
+        "Water at the base rather than over the leaves",
+        "Pick often once pods appear to keep more coming"
+      ]
+    },
+    {
+      "id": "tomato",
+      "name": "Tomato",
+      "scientific_name": "Solanum lycopersicum",
+      "category": "fruiting_veg",
+      "type": "annual",
+      "zone_min": 3,
+      "zone_max": 10,
+      "sun": "full",
+      "days_to_maturity": 75,
+      "frost_tolerant": false,
+      "difficulty": 3,
+      "tags": ["edible", "productive", "warm_season"],
+      "windows": [
+        { "method": "transplant", "start": { "ref": "last_frost", "offset_days": 7 }, "end": { "ref": "last_frost", "offset_days": 40 } }
+      ],
+      "why": "The payoff plant. Needs a long warm run, so timing matters more than with most.",
+      "how": [
+        "Set transplants deep, burying the lower third of the stem",
+        "Stake or cage at planting time, not later",
+        "Water deeply at the base twice a week rather than a little daily"
+      ]
+    },
+    {
+      "id": "basil",
+      "name": "Basil",
+      "scientific_name": "Ocimum basilicum",
+      "category": "herb",
+      "type": "annual",
+      "zone_min": 4,
+      "zone_max": 11,
+      "sun": "full",
+      "days_to_maturity": 60,
+      "frost_tolerant": false,
+      "difficulty": 2,
+      "tags": ["edible", "fragrant", "warm_season", "container_friendly"],
+      "windows": [
+        { "method": "direct_sow", "start": { "ref": "last_frost", "offset_days": 14 }, "end": { "ref": "first_frost", "offset_days": -75 } }
+      ],
+      "why": "Loves the same heat tomatoes do, and pinching it back keeps it going for months.",
+      "how": [
+        "Wait until nights stay above 50F, then sow shallowly",
+        "Pinch the top set of leaves once it's 6 inches tall",
+        "Remove flower buds as they form to keep leaves tender"
+      ]
+    },
+    {
+      "id": "garlic",
+      "name": "Garlic",
+      "scientific_name": "Allium sativum",
+      "category": "bulb_edible",
+      "type": "overwintering",
+      "zone_min": 3,
+      "zone_max": 9,
+      "sun": "full",
+      "days_to_maturity": null,
+      "frost_tolerant": true,
+      "difficulty": 1,
+      "tags": ["edible", "low_care", "beginner_win"],
+      "windows": [
+        { "method": "plant_cloves", "start": { "ref": "first_frost", "offset_days": -40 }, "end": { "ref": "first_frost", "offset_days": 14 } }
+      ],
+      "why": "Plant it in fall, ignore it all winter, harvest next summer. Almost no way to fail.",
+      "how": [
+        "Split a head into cloves and plant pointy end up, 2 inches deep",
+        "Space cloves 6 inches apart, then mulch over the top",
+        "Leave it alone until the lower leaves brown next summer"
+      ]
+    },
+    {
+      "id": "purple_coneflower",
+      "name": "Purple coneflower",
+      "scientific_name": "Echinacea purpurea",
+      "category": "perennial_flower",
+      "type": "perennial",
+      "zone_min": 3,
+      "zone_max": 9,
+      "sun": "full_or_part",
+      "days_to_maturity": null,
+      "frost_tolerant": true,
+      "difficulty": 1,
+      "tags": ["pollinator", "native_east", "showy", "long_bloom", "drought_tolerant", "low_care"],
+      "windows": [
+        { "method": "transplant", "start": { "ref": "last_frost", "offset_days": -14 }, "end": { "ref": "last_frost", "offset_days": 60 } },
+        { "method": "transplant", "start": { "ref": "first_frost", "offset_days": -70 }, "end": { "ref": "first_frost", "offset_days": -21 } }
+      ],
+      "why": "Blooms for months, feeds bees all summer, then feeds goldfinches if you leave the seed heads.",
+      "how": [
+        "Plant so the crown sits level with the soil surface",
+        "Water weekly the first season, then largely leave it alone",
+        "Skip the fall cleanup so birds can eat the seeds"
+      ]
+    },
+    {
+      "id": "black_eyed_susan",
+      "name": "Black-eyed Susan",
+      "scientific_name": "Rudbeckia hirta",
+      "category": "perennial_flower",
+      "type": "perennial",
+      "zone_min": 3,
+      "zone_max": 9,
+      "sun": "full",
+      "days_to_maturity": null,
+      "frost_tolerant": true,
+      "difficulty": 1,
+      "tags": ["pollinator", "native_east", "showy", "long_bloom", "low_care", "drought_tolerant"],
+      "windows": [
+        { "method": "transplant", "start": { "ref": "last_frost", "offset_days": -14 }, "end": { "ref": "last_frost", "offset_days": 60 } },
+        { "method": "transplant", "start": { "ref": "first_frost", "offset_days": -70 }, "end": { "ref": "first_frost", "offset_days": -21 } }
+      ],
+      "why": "Spreads on its own, blooms when most things have quit, and asks for nothing.",
+      "how": [
+        "Give it full sun and room to spread",
+        "Water until established, then only in a drought",
+        "Divide clumps every few years if the centers thin out"
+      ]
+    },
+    {
+      "id": "butterfly_weed",
+      "name": "Butterfly weed",
+      "scientific_name": "Asclepias tuberosa",
+      "category": "perennial_flower",
+      "type": "perennial",
+      "zone_min": 3,
+      "zone_max": 9,
+      "sun": "full",
+      "days_to_maturity": null,
+      "frost_tolerant": true,
+      "difficulty": 2,
+      "tags": ["pollinator", "native_east", "showy", "drought_tolerant", "low_care", "host_plant"],
+      "windows": [
+        { "method": "transplant", "start": { "ref": "last_frost", "offset_days": -7 }, "end": { "ref": "last_frost", "offset_days": 50 } },
+        { "method": "transplant", "start": { "ref": "first_frost", "offset_days": -70 }, "end": { "ref": "first_frost", "offset_days": -28 } }
+      ],
+      "why": "One of the few plants monarch caterpillars can actually eat, not just visit.",
+      "how": [
+        "Pick a permanent spot: the taproot hates being moved",
+        "Plant in lean, well-drained soil and skip the fertilizer",
+        "Be patient in spring, it emerges later than almost everything else"
+      ]
+    },
+    {
+      "id": "bee_balm",
+      "name": "Bee balm",
+      "scientific_name": "Monarda didyma",
+      "category": "perennial_flower",
+      "type": "perennial",
+      "zone_min": 4,
+      "zone_max": 9,
+      "sun": "full_or_part",
+      "days_to_maturity": null,
+      "frost_tolerant": true,
+      "difficulty": 2,
+      "tags": ["pollinator", "native_east", "showy", "fragrant", "long_bloom"],
+      "windows": [
+        { "method": "transplant", "start": { "ref": "last_frost", "offset_days": -7 }, "end": { "ref": "last_frost", "offset_days": 55 } },
+        { "method": "transplant", "start": { "ref": "first_frost", "offset_days": -65 }, "end": { "ref": "first_frost", "offset_days": -28 } }
+      ],
+      "why": "Hummingbirds find it within days of blooming.",
+      "how": [
+        "Give it airflow between plants, it mildews when crowded",
+        "Keep soil evenly moist, unlike most natives here",
+        "Cut spent flowers to pull a second round of bloom"
+      ]
+    },
+    {
+      "id": "yarrow",
+      "name": "Yarrow",
+      "scientific_name": "Achillea millefolium",
+      "category": "perennial_flower",
+      "type": "perennial",
+      "zone_min": 3,
+      "zone_max": 9,
+      "sun": "full",
+      "days_to_maturity": null,
+      "frost_tolerant": true,
+      "difficulty": 1,
+      "tags": ["pollinator", "drought_tolerant", "low_care", "long_bloom", "showy"],
+      "windows": [
+        { "method": "transplant", "start": { "ref": "last_frost", "offset_days": -14 }, "end": { "ref": "last_frost", "offset_days": 60 } },
+        { "method": "transplant", "start": { "ref": "first_frost", "offset_days": -70 }, "end": { "ref": "first_frost", "offset_days": -21 } }
+      ],
+      "why": "Thrives on neglect and poor soil. Watering it too much is the main way to kill it.",
+      "how": [
+        "Plant in the worst, driest sunny spot you have",
+        "Do not fertilize, rich soil makes it flop",
+        "Shear after the first bloom for a second flush"
+      ]
+    },
+    {
+      "id": "zinnia",
+      "name": "Zinnia",
+      "scientific_name": "Zinnia elegans",
+      "category": "annual_flower",
+      "type": "annual",
+      "zone_min": 2,
+      "zone_max": 11,
+      "sun": "full",
+      "days_to_maturity": 60,
+      "frost_tolerant": false,
+      "difficulty": 1,
+      "tags": ["pollinator", "showy", "fast", "unusual", "beginner_win", "cut_flower"],
+      "windows": [
+        { "method": "direct_sow", "start": { "ref": "last_frost", "offset_days": 7 }, "end": { "ref": "first_frost", "offset_days": -75 } }
+      ],
+      "why": "Sprouts in days, blooms until frost, and comes in colors that look made up.",
+      "how": [
+        "Sow directly in warm soil, they resent transplanting",
+        "Thin to 9 inches so air moves between them",
+        "Cut flowers constantly, it makes the plant produce more"
+      ]
+    },
+    {
+      "id": "cosmos",
+      "name": "Cosmos",
+      "scientific_name": "Cosmos bipinnatus",
+      "category": "annual_flower",
+      "type": "annual",
+      "zone_min": 2,
+      "zone_max": 11,
+      "sun": "full",
+      "days_to_maturity": 65,
+      "frost_tolerant": false,
+      "difficulty": 1,
+      "tags": ["pollinator", "showy", "low_care", "beginner_win", "cut_flower"],
+      "windows": [
+        { "method": "direct_sow", "start": { "ref": "last_frost", "offset_days": 0 }, "end": { "ref": "first_frost", "offset_days": -80 } }
+      ],
+      "why": "Grows in bad soil, self-sows for next year, and looks like a meadow with no effort.",
+      "how": [
+        "Scatter seeds where you want them and rake in lightly",
+        "Do not fertilize, poor soil gives more flowers",
+        "Leave a few seed heads in fall and they'll return"
+      ]
+    },
+    {
+      "id": "sunflower",
+      "name": "Sunflower",
+      "scientific_name": "Helianthus annuus",
+      "category": "annual_flower",
+      "type": "annual",
+      "zone_min": 2,
+      "zone_max": 11,
+      "sun": "full",
+      "days_to_maturity": 70,
+      "frost_tolerant": false,
+      "difficulty": 1,
+      "tags": ["pollinator", "showy", "fast", "beginner_win"],
+      "windows": [
+        { "method": "direct_sow", "start": { "ref": "last_frost", "offset_days": 0 }, "end": { "ref": "first_frost", "offset_days": -85 } }
+      ],
+      "why": "Big seeds a kid can plant, and you can watch it grow week to week.",
+      "how": [
+        "Sow 1 inch deep against a fence or wall for wind support",
+        "Thin to 12 inches apart once they're a few inches tall",
+        "Leave the heads up in fall for birds"
+      ]
+    },
+    {
+      "id": "daffodil",
+      "name": "Daffodil",
+      "scientific_name": "Narcissus",
+      "category": "bulb_flower",
+      "type": "perennial",
+      "zone_min": 3,
+      "zone_max": 8,
+      "sun": "full_or_part",
+      "days_to_maturity": null,
+      "frost_tolerant": true,
+      "difficulty": 1,
+      "tags": ["showy", "low_care", "deer_resistant", "fragrant", "beginner_win"],
+      "windows": [
+        { "method": "plant_bulbs", "start": { "ref": "first_frost", "offset_days": -50 }, "end": { "ref": "first_frost", "offset_days": 14 } }
+      ],
+      "why": "Plant once, come back every spring for decades. Deer and squirrels leave them alone.",
+      "how": [
+        "Dig 6 inches deep and set bulbs pointy end up",
+        "Plant in clusters of 7 or more, not single-file rows",
+        "Let the leaves yellow fully before cutting them back"
+      ]
+    },
+    {
+      "id": "tulip",
+      "name": "Tulip",
+      "scientific_name": "Tulipa",
+      "category": "bulb_flower",
+      "type": "perennial",
+      "zone_min": 3,
+      "zone_max": 7,
+      "sun": "full",
+      "days_to_maturity": null,
+      "frost_tolerant": true,
+      "difficulty": 2,
+      "tags": ["showy", "cut_flower"],
+      "windows": [
+        { "method": "plant_bulbs", "start": { "ref": "first_frost", "offset_days": -45 }, "end": { "ref": "first_frost", "offset_days": 7 } }
+      ],
+      "why": "The biggest spring color payoff for one afternoon of fall work.",
+      "how": [
+        "Plant 8 inches deep, deeper than feels right, for sturdier stems",
+        "Add chicken wire over the bed if squirrels are a problem",
+        "Treat them as short-lived, most fade after 2 or 3 years"
+      ]
+    },
+    {
+      "id": "lavender",
+      "name": "Lavender",
+      "scientific_name": "Lavandula angustifolia",
+      "category": "shrub",
+      "type": "perennial",
+      "zone_min": 5,
+      "zone_max": 9,
+      "sun": "full",
+      "days_to_maturity": null,
+      "frost_tolerant": true,
+      "difficulty": 3,
+      "tags": ["pollinator", "fragrant", "drought_tolerant", "low_care", "showy"],
+      "windows": [
+        { "method": "transplant", "start": { "ref": "last_frost", "offset_days": 0 }, "end": { "ref": "last_frost", "offset_days": 50 } },
+        { "method": "transplant", "start": { "ref": "first_frost", "offset_days": -75 }, "end": { "ref": "first_frost", "offset_days": -45 } }
+      ],
+      "why": "Smells incredible and needs almost no water once established. Drainage is everything.",
+      "how": [
+        "Plant in gritty, fast-draining soil, never in a low wet spot",
+        "Water sparingly, wet roots in winter is what kills it",
+        "Prune lightly after bloom, never cut into bare wood"
+      ]
+    },
+    {
+      "id": "sedum_autumn_joy",
+      "name": "Sedum 'Autumn Joy'",
+      "scientific_name": "Hylotelephium telephium",
+      "category": "succulent",
+      "type": "perennial",
+      "zone_min": 3,
+      "zone_max": 9,
+      "sun": "full",
+      "days_to_maturity": null,
+      "frost_tolerant": true,
+      "difficulty": 1,
+      "tags": ["pollinator", "drought_tolerant", "low_care", "showy", "beginner_win"],
+      "windows": [
+        { "method": "transplant", "start": { "ref": "last_frost", "offset_days": -7 }, "end": { "ref": "last_frost", "offset_days": 60 } },
+        { "method": "transplant", "start": { "ref": "first_frost", "offset_days": -70 }, "end": { "ref": "first_frost", "offset_days": -21 } }
+      ],
+      "why": "Blooms in late fall when nothing else does, and bees swarm it.",
+      "how": [
+        "Plant in full sun and average soil, no amendments needed",
+        "Water only during real drought",
+        "Leave the dried flower heads standing through winter"
+      ]
+    },
+    {
+      "id": "russian_sage",
+      "name": "Russian sage",
+      "scientific_name": "Salvia yangii",
+      "category": "shrub",
+      "type": "perennial",
+      "zone_min": 4,
+      "zone_max": 9,
+      "sun": "full",
+      "days_to_maturity": null,
+      "frost_tolerant": true,
+      "difficulty": 2,
+      "tags": ["pollinator", "drought_tolerant", "low_care", "fragrant", "showy", "deer_resistant"],
+      "windows": [
+        { "method": "transplant", "start": { "ref": "last_frost", "offset_days": 0 }, "end": { "ref": "last_frost", "offset_days": 55 } },
+        { "method": "transplant", "start": { "ref": "first_frost", "offset_days": -75 }, "end": { "ref": "first_frost", "offset_days": -40 } }
+      ],
+      "why": "Months of hazy blue bloom on a plant that actively prefers being ignored.",
+      "how": [
+        "Give it full sun and sharp drainage",
+        "Cut the whole thing to 6 inches in early spring",
+        "Never fertilize, it flops when well fed"
+      ]
+    },
+    {
+      "id": "hosta",
+      "name": "Hosta",
+      "scientific_name": "Hosta",
+      "category": "foliage",
+      "type": "perennial",
+      "zone_min": 3,
+      "zone_max": 8,
+      "sun": "shade",
+      "days_to_maturity": null,
+      "frost_tolerant": true,
+      "difficulty": 1,
+      "tags": ["low_care", "shade_solution", "showy", "beginner_win"],
+      "windows": [
+        { "method": "transplant", "start": { "ref": "last_frost", "offset_days": -14 }, "end": { "ref": "last_frost", "offset_days": 60 } },
+        { "method": "transplant", "start": { "ref": "first_frost", "offset_days": -60 }, "end": { "ref": "first_frost", "offset_days": -21 } }
+      ],
+      "why": "One of the few things that genuinely thrives in deep shade where grass won't grow.",
+      "how": [
+        "Plant in shade with the crown at soil level",
+        "Mulch to hold moisture, they dislike drying out",
+        "Expect slug holes, and set traps early if it bothers you"
+      ]
+    }
+  ]
+}
