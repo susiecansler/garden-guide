@@ -159,15 +159,17 @@ a $20 month becomes a $2,000 month.
 
 ---
 
-## 6. Two risks worth deciding on early
+## 6. Risk
 
-**Photo ID confidence.** Identifying a blurry weed photo is genuinely hard — for a model or a
-human. When an identification drives a herbicide recommendation, a wrong answer has a real cost.
-Always show confidence, offer the next-likeliest alternatives, and let the user correct it.
-Never present an ID as certain when it isn't.
+**Safety claims: decided — the app doesn't make them.** No edibility or toxicity judgments, no
+product names or application instructions. See
+[recommendation-logic.md §9](recommendation-logic.md#9-scope-what-this-app-does-not-claim) for
+the full rule and how the weed engine handles it. This is now enforced in the data model rather
+than left to prompt wording, which matters: a scope rule that only lives in a system prompt is
+one bad generation away from being violated.
 
-**Edibility and chemical advice.** "This plant is safe to eat" and "apply this herbicide" are
-different in kind from "plant spinach in September." Decide deliberately whether the app makes
-those claims at all. The safe default for v1: identify plants, but never affirmatively tell
-someone something is safe to consume, and point to product labels rather than restating chemical
-application instructions.
+**Photo ID confidence — still open.** Identifying a blurry weed photo is genuinely hard, for a
+model or a human. Since we're not making safety claims, a wrong ID is no longer dangerous, but
+it's still the fastest way to lose a user's trust. Show confidence, offer the next-likeliest
+alternatives, and let people correct it. Never present an identification as certain when it
+isn't.

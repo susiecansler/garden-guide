@@ -24,6 +24,9 @@ HORIZON_DAYS = 45
 # Extra days a frost-tolerant crop can keep growing past the first frost date.
 FROST_GRACE_DAYS = 21
 
+# Appended whenever a recommendation involves a product. We give timing, never dosing.
+LABEL_NOTE = "Follow the directions on whatever product you choose - we don't give application instructions."
+
 
 GOALS = {
     "food": {
@@ -335,18 +338,29 @@ def recommend_weed_actions(
                 break
 
         if open_now:
-            # Among currently-open methods, recommend the most effective one.
-            w, start, end = max(open_now, key=lambda t: t[0]["effectiveness"])
+            # Prefer hands-on methods, even at some cost in effectiveness. The app
+            # doesn't recommend products - see docs/recommendation-logic.md section 10.
+            def rank(entry: tuple) -> float:
+                window = entry[0]
+                bonus = 0.15 if window["method_type"] == "manual" else 0.0
+                return window["effectiveness"] + bonus
+
+            w, start, end = max(open_now, key=rank)
             remaining = (end - clock.today).days
             when = f"Now through {end:%b %-d}"
             if remaining <= 21:
                 when += f" - about {remaining} days left"
+
+            how = [w["instruction"], f"How to spot it: {weed['id_hints']}"]
+            if w["method_type"] == "chemical":
+                how.append(LABEL_NOTE)
+
             recs.append(
                 Rec(
                     what=f"{weed['name']}: {w['label'].lower()}",
                     when=when,
                     why=weed["key_fact"],
-                    how=[w["instruction"], f"How to spot it: {weed['id_hints']}"],
+                    how=how,
                     difficulty="Easy" if w["effectiveness"] >= 0.7 else "Moderate",
                     score=w["effectiveness"],
                     status="open",

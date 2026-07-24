@@ -228,7 +228,43 @@ needs real sources:
 
 ---
 
-## 9. Open questions
+## 9. Scope: what this app does not claim
+
+**Decided.** The app gives planting and timing guidance. It does not make safety claims.
+Concretely:
+
+| The app does | The app does not |
+|---|---|
+| Identify a plant from a photo | Say whether it's safe to eat, touch, or give to a pet |
+| Say *when* a weed is best dealt with | Give product names, dosing, or application instructions |
+| Recommend hands-on control methods | Recommend spraying anything |
+| Recommend edible crops to plant | Tell you something growing in your yard is edible |
+
+**The exposure is photo identification, not planting advice.** Recommending someone plant
+lettuce is not a safety claim — they chose to buy and grow it. The risk is a user photographing
+an unknown berry or mushroom in their yard, getting an identification, and inferring that the
+identification is a clearance to eat it. So the rule lives at the photo-ID boundary: identify
+the plant, stop there, and never volunteer edibility or toxicity in either direction. "This is
+not poisonous" is as much a safety claim as "this is safe."
+
+**Weeds are where this actually bites**, because chemical control is a real part of the domain
+and pretending otherwise would make the advice worse. The resolution: the genuinely valuable
+thing we know is *timing*, and timing is separable from product recommendation.
+
+- Every control method carries `method_type: "manual" | "chemical"`.
+- Manual methods get a scoring bonus, so they win when they're anywhere near as effective.
+- Where a product is the only honest answer (nutsedge past the pulling window), we say what
+  *category* of product actually works and why the usual one doesn't — that's disambiguating
+  information, not an instruction — then defer to the label.
+- No recommendation ever includes a rate, a dilution, or a brand.
+
+This costs almost nothing in usefulness. "Dig dandelions in fall, because the plant is pulling
+energy down to its taproot" is the same insight that makes fall treatment effective, and it's
+better advice for most home gardeners anyway.
+
+---
+
+## 10. Open questions
 
 - **Sun exposure** is the biggest missing input. It heavily determines what will actually
   survive, but asking "how many hours of direct sun?" is exactly the kind of friction we're

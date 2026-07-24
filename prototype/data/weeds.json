@@ -1,5 +1,5 @@
 {
-  "_comment": "SEED DATA - hand-entered, UNVERIFIED. Control windows are offsets in days from a frost date. 'effectiveness' is how well the method works during that window (0-1) and is the main thing that gets ranked.",
+  "_comment": "SEED DATA - hand-entered, UNVERIFIED. Control windows are offsets in days from a frost date. 'effectiveness' is how well the method works during that window (0-1). 'method_type' is 'manual' (hands-on) or 'chemical' (involves a product) - the app prefers manual methods and never gives application instructions for products. See docs/recommendation-logic.md section 10.",
   "weeds": [
     {
       "id": "crabgrass",
@@ -11,14 +11,16 @@
       "control_windows": [
         {
           "method": "pre_emergent",
+          "method_type": "chemical",
           "start": { "ref": "last_frost", "offset_days": -35 },
           "end": { "ref": "last_frost", "offset_days": 10 },
           "effectiveness": 0.95,
-          "label": "Apply pre-emergent",
-          "instruction": "Apply before soil reaches 55F. Once you can see crabgrass, this window has closed for the year."
+          "label": "The pre-emergent window is open",
+          "instruction": "Pre-emergent treatments only work before the seeds sprout. Once you can see crabgrass, this window has closed until next spring."
         },
         {
           "method": "hand_pull",
+          "method_type": "manual",
           "start": { "ref": "last_frost", "offset_days": 10 },
           "end": { "ref": "first_frost", "offset_days": -70 },
           "effectiveness": 0.6,
@@ -27,6 +29,7 @@
         },
         {
           "method": "prevent_seed",
+          "method_type": "manual",
           "start": { "ref": "first_frost", "offset_days": -70 },
           "end": { "ref": "first_frost", "offset_days": -10 },
           "effectiveness": 0.75,
@@ -41,23 +44,25 @@
       "scientific_name": "Taraxacum officinale",
       "type": "perennial_broadleaf",
       "id_hints": "Jagged-toothed leaves in a flat rosette, single yellow flower per hollow stem, milky sap.",
-      "key_fact": "Fall treatment works far better than spring, because the plant is pulling resources down into its taproot.",
+      "key_fact": "Fall is the best time to deal with them, whatever method you use - the plant is pulling energy down into its taproot, so damage done now reaches the root instead of just the leaves.",
       "control_windows": [
         {
-          "method": "fall_treatment",
+          "method": "fall_dig",
+          "method_type": "manual",
           "start": { "ref": "first_frost", "offset_days": -75 },
           "end": { "ref": "first_frost", "offset_days": -10 },
-          "effectiveness": 0.9,
-          "label": "Treat or dig now",
-          "instruction": "This is the single best window of the year. The plant carries whatever you apply straight down to the root."
+          "effectiveness": 0.85,
+          "label": "Dig them out now",
+          "instruction": "This is the best window of the year. Dig after rain when soil is soft, and get the full 6-10 inches of taproot - any fragment left behind regrows."
         },
         {
           "method": "dig_taproot",
+          "method_type": "manual",
           "start": { "ref": "last_frost", "offset_days": -20 },
           "end": { "ref": "first_frost", "offset_days": -75 },
           "effectiveness": 0.45,
           "label": "Dig out the taproot",
-          "instruction": "Dig when soil is soft after rain. Any root fragment left behind regrows, so get the full 6-10 inches."
+          "instruction": "Workable any time the soil is soft, but expect more regrowth than digging in fall. Get the whole root."
         }
       ]
     },
@@ -70,20 +75,22 @@
       "key_fact": "It roots at every node it touches, so pulling a strand usually leaves a dozen new plants behind.",
       "control_windows": [
         {
+          "method": "smother",
+          "method_type": "manual",
+          "start": { "ref": "last_frost", "offset_days": 0 },
+          "end": { "ref": "first_frost", "offset_days": -30 },
+          "effectiveness": 0.7,
+          "label": "Smother the patch",
+          "instruction": "Cover with cardboard and several inches of mulch, and leave it for a full season. Slower than other approaches, but it works and it doesn't spread the plant around."
+        },
+        {
           "method": "fall_treatment",
+          "method_type": "chemical",
           "start": { "ref": "first_frost", "offset_days": -70 },
           "end": { "ref": "first_frost", "offset_days": -10 },
           "effectiveness": 0.85,
-          "label": "Treat now, before frost",
-          "instruction": "Fall is by far the most effective time. Spring treatment mostly burns back the top and it returns."
-        },
-        {
-          "method": "smother",
-          "start": { "ref": "last_frost", "offset_days": 0 },
-          "end": { "ref": "first_frost", "offset_days": -70 },
-          "effectiveness": 0.5,
-          "label": "Smother the patch",
-          "instruction": "Cover with cardboard and mulch for a full season. Slower than treating, but it works without chemicals."
+          "label": "The effective treatment window is open",
+          "instruction": "If you treat this patch, fall is the window that works - the plant is moving resources to its roots. Spring treatment mostly burns back the top and it returns."
         }
       ]
     },
@@ -96,15 +103,17 @@
       "key_fact": "It germinates in fall, not spring. By the time you notice it in March, it's already setting seed.",
       "control_windows": [
         {
-          "method": "fall_prevention",
+          "method": "fall_mulch",
+          "method_type": "manual",
           "start": { "ref": "first_frost", "offset_days": -50 },
           "end": { "ref": "first_frost", "offset_days": 30 },
           "effectiveness": 0.85,
-          "label": "Mulch or pre-emergent now",
-          "instruction": "Act as it germinates in fall. Mulch bare soil now and you skip the spring carpet entirely."
+          "label": "Mulch bare soil now",
+          "instruction": "Act as it germinates in fall. Two inches of mulch over bare ground now and you skip the spring carpet entirely."
         },
         {
           "method": "hand_pull",
+          "method_type": "manual",
           "start": { "ref": "last_frost", "offset_days": -70 },
           "end": { "ref": "last_frost", "offset_days": 20 },
           "effectiveness": 0.55,
@@ -119,23 +128,25 @@
       "scientific_name": "Cyperus esculentus",
       "type": "sedge",
       "id_hints": "Bright yellow-green, stiffly upright, grows noticeably faster than surrounding grass. Stems are triangular, roll one between your fingers.",
-      "key_fact": "Pulling a mature plant snaps off underground tubers, and each one becomes a new plant. Pulling can make it worse.",
+      "key_fact": "It's a sedge - not a grass and not a broadleaf. That's why the usual weed products in the shed do nothing to it.",
       "control_windows": [
         {
           "method": "early_removal",
+          "method_type": "manual",
           "start": { "ref": "last_frost", "offset_days": 14 },
           "end": { "ref": "last_frost", "offset_days": 75 },
           "effectiveness": 0.7,
           "label": "Remove while still young",
-          "instruction": "Only worth pulling before the plant has 5 or 6 leaves, which is before it forms tubers. After that, treat instead."
+          "instruction": "Only worth pulling before the plant has 5 or 6 leaves, which is before it forms tubers. Pulling a mature plant snaps off the tubers and each one becomes a new plant."
         },
         {
           "method": "targeted_treatment",
+          "method_type": "chemical",
           "start": { "ref": "last_frost", "offset_days": 75 },
           "end": { "ref": "first_frost", "offset_days": -30 },
           "effectiveness": 0.6,
-          "label": "Use a sedge-specific product",
-          "instruction": "Ordinary broadleaf weed killers do nothing here. It's a sedge, not a grass or a broadleaf, and needs a product that says so."
+          "label": "Past the point where pulling helps",
+          "instruction": "Pulling now spreads it. If you treat it, the product has to be one labeled for sedges specifically - broadleaf and grass products do nothing here."
         }
       ]
     },
@@ -148,20 +159,13 @@
       "key_fact": "Roots reach 15 feet down and every fragment resprouts. Plan on managing it for years rather than eliminating it.",
       "control_windows": [
         {
-          "method": "fall_treatment",
-          "start": { "ref": "first_frost", "offset_days": -70 },
-          "end": { "ref": "first_frost", "offset_days": -14 },
-          "effectiveness": 0.7,
-          "label": "Treat while it moves resources down",
-          "instruction": "Best window of the year, but expect to repeat it for several seasons. There is no one-time fix."
-        },
-        {
           "method": "persistent_cutting",
+          "method_type": "manual",
           "start": { "ref": "last_frost", "offset_days": 0 },
-          "end": { "ref": "first_frost", "offset_days": -70 },
-          "effectiveness": 0.4,
+          "end": { "ref": "first_frost", "offset_days": -30 },
+          "effectiveness": 0.55,
           "label": "Cut it back every two weeks",
-          "instruction": "Never let it leaf out fully. Starving the roots takes a full season but does gradually weaken it."
+          "instruction": "Never let it leaf out fully. Starving the roots takes a full season but does gradually weaken it, and it's the approach that doesn't spread root fragments."
         }
       ]
     },
@@ -175,6 +179,7 @@
       "control_windows": [
         {
           "method": "remove_and_bag",
+          "method_type": "manual",
           "start": { "ref": "last_frost", "offset_days": 20 },
           "end": { "ref": "first_frost", "offset_days": -15 },
           "effectiveness": 0.75,
@@ -183,6 +188,7 @@
         },
         {
           "method": "mulch",
+          "method_type": "manual",
           "start": { "ref": "last_frost", "offset_days": 0 },
           "end": { "ref": "first_frost", "offset_days": -45 },
           "effectiveness": 0.65,
