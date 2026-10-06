@@ -1,0 +1,2256 @@
+{
+ "_comment": "Plants people can say they already grow. The engine only recommends plants in plants.json; these exist so 'already growing' understands far more gardens - they feed the variety nudge (by category). Categories are broad garden groupings, hand-assigned. Core-plant aliases make the search box match everyday names.",
+ "core_aliases": {
+  "tomato": [
+   "tomatoes",
+   "cherry tomato",
+   "roma",
+   "heirloom tomato",
+   "grape tomato"
+  ],
+  "bush_beans": [
+   "green beans",
+   "string beans",
+   "snap beans",
+   "beans"
+  ],
+  "lettuce": [
+   "lettuce",
+   "romaine",
+   "butterhead",
+   "salad greens",
+   "mesclun"
+  ],
+  "spinach": [],
+  "radish": [
+   "radishes"
+  ],
+  "kale": [
+   "lacinato",
+   "dinosaur kale"
+  ],
+  "basil": [
+   "sweet basil",
+   "genovese"
+  ],
+  "garlic": [
+   "garlic bulbs"
+  ],
+  "purple_coneflower": [
+   "echinacea",
+   "coneflower"
+  ],
+  "black_eyed_susan": [
+   "rudbeckia"
+  ],
+  "butterfly_weed": [
+   "orange milkweed"
+  ],
+  "bee_balm": [
+   "monarda",
+   "bergamot"
+  ],
+  "yarrow": [
+   "achillea"
+  ],
+  "zinnia": [
+   "zinnias"
+  ],
+  "cosmos": [],
+  "sunflower": [
+   "sunflowers"
+  ],
+  "daffodil": [
+   "daffodils",
+   "narcissus",
+   "jonquil"
+  ],
+  "tulip": [
+   "tulips"
+  ],
+  "lavender": [
+   "english lavender"
+  ],
+  "sedum_autumn_joy": [
+   "autumn joy",
+   "sedum autumn joy"
+  ],
+  "russian_sage": [
+   "perovskia"
+  ],
+  "hosta": [
+   "hostas",
+   "plantain lily"
+  ]
+ },
+ "plants": [
+  {
+   "id": "x_bell_pepper",
+   "name": "Bell pepper",
+   "latin": "Capsicum annuum",
+   "category": "fruiting_veg",
+   "aliases": [
+    "sweet pepper",
+    "peppers"
+   ]
+  },
+  {
+   "id": "x_hot_pepper",
+   "name": "Hot pepper",
+   "latin": "Capsicum annuum",
+   "category": "fruiting_veg",
+   "aliases": [
+    "chili",
+    "chile",
+    "jalapeño",
+    "jalapeno",
+    "habanero",
+    "cayenne"
+   ]
+  },
+  {
+   "id": "x_eggplant",
+   "name": "Eggplant",
+   "latin": "Solanum melongena",
+   "category": "fruiting_veg",
+   "aliases": [
+    "aubergine"
+   ]
+  },
+  {
+   "id": "x_tomatillo",
+   "name": "Tomatillo",
+   "latin": "Physalis philadelphica",
+   "category": "fruiting_veg",
+   "aliases": []
+  },
+  {
+   "id": "x_ground_cherry",
+   "name": "Ground cherry",
+   "latin": "Physalis pruinosa",
+   "category": "fruiting_veg",
+   "aliases": []
+  },
+  {
+   "id": "x_cucumber",
+   "name": "Cucumber",
+   "latin": "Cucumis sativus",
+   "category": "fruiting_veg",
+   "aliases": [
+    "pickles",
+    "cukes"
+   ]
+  },
+  {
+   "id": "x_zucchini",
+   "name": "Zucchini",
+   "latin": "Cucurbita pepo",
+   "category": "fruiting_veg",
+   "aliases": [
+    "courgette"
+   ]
+  },
+  {
+   "id": "x_summer_squash",
+   "name": "Summer squash",
+   "latin": "Cucurbita pepo",
+   "category": "fruiting_veg",
+   "aliases": [
+    "yellow squash",
+    "pattypan"
+   ]
+  },
+  {
+   "id": "x_winter_squash",
+   "name": "Winter squash",
+   "latin": "Cucurbita maxima",
+   "category": "fruiting_veg",
+   "aliases": [
+    "butternut",
+    "acorn squash",
+    "squash"
+   ]
+  },
+  {
+   "id": "x_pumpkin",
+   "name": "Pumpkin",
+   "latin": "Cucurbita pepo",
+   "category": "fruiting_veg",
+   "aliases": []
+  },
+  {
+   "id": "x_watermelon",
+   "name": "Watermelon",
+   "latin": "Citrullus lanatus",
+   "category": "fruiting_veg",
+   "aliases": []
+  },
+  {
+   "id": "x_cantaloupe",
+   "name": "Cantaloupe",
+   "latin": "Cucumis melo",
+   "category": "fruiting_veg",
+   "aliases": [
+    "melon",
+    "muskmelon",
+    "honeydew"
+   ]
+  },
+  {
+   "id": "x_okra",
+   "name": "Okra",
+   "latin": "Abelmoschus esculentus",
+   "category": "fruiting_veg",
+   "aliases": []
+  },
+  {
+   "id": "x_sweet_corn",
+   "name": "Sweet corn",
+   "latin": "Zea mays",
+   "category": "fruiting_veg",
+   "aliases": [
+    "corn"
+   ]
+  },
+  {
+   "id": "x_peas",
+   "name": "Peas",
+   "latin": "Pisum sativum",
+   "category": "legume",
+   "aliases": [
+    "snap peas",
+    "snow peas",
+    "sugar snap",
+    "garden peas"
+   ]
+  },
+  {
+   "id": "x_pole_beans",
+   "name": "Pole beans",
+   "latin": "Phaseolus vulgaris",
+   "category": "legume",
+   "aliases": [
+    "runner beans"
+   ]
+  },
+  {
+   "id": "x_lima_beans",
+   "name": "Lima beans",
+   "latin": "Phaseolus lunatus",
+   "category": "legume",
+   "aliases": [
+    "butter beans"
+   ]
+  },
+  {
+   "id": "x_edamame",
+   "name": "Edamame",
+   "latin": "Glycine max",
+   "category": "legume",
+   "aliases": [
+    "soybeans"
+   ]
+  },
+  {
+   "id": "x_fava_beans",
+   "name": "Fava beans",
+   "latin": "Vicia faba",
+   "category": "legume",
+   "aliases": [
+    "broad beans"
+   ]
+  },
+  {
+   "id": "x_black_eyed_peas",
+   "name": "Black-eyed peas",
+   "latin": "Vigna unguiculata",
+   "category": "legume",
+   "aliases": [
+    "cowpeas",
+    "southern peas"
+   ]
+  },
+  {
+   "id": "x_peanuts",
+   "name": "Peanuts",
+   "latin": "Arachis hypogaea",
+   "category": "legume",
+   "aliases": []
+  },
+  {
+   "id": "x_swiss_chard",
+   "name": "Swiss chard",
+   "latin": "Beta vulgaris",
+   "category": "leafy_green",
+   "aliases": [
+    "chard",
+    "rainbow chard"
+   ]
+  },
+  {
+   "id": "x_collard_greens",
+   "name": "Collard greens",
+   "latin": "Brassica oleracea",
+   "category": "leafy_green",
+   "aliases": [
+    "collards"
+   ]
+  },
+  {
+   "id": "x_arugula",
+   "name": "Arugula",
+   "latin": "Eruca vesicaria",
+   "category": "leafy_green",
+   "aliases": [
+    "rocket"
+   ]
+  },
+  {
+   "id": "x_mustard_greens",
+   "name": "Mustard greens",
+   "latin": "Brassica juncea",
+   "category": "leafy_green",
+   "aliases": []
+  },
+  {
+   "id": "x_bok_choy",
+   "name": "Bok choy",
+   "latin": "Brassica rapa",
+   "category": "leafy_green",
+   "aliases": [
+    "pak choi"
+   ]
+  },
+  {
+   "id": "x_napa_cabbage",
+   "name": "Napa cabbage",
+   "latin": "Brassica rapa",
+   "category": "leafy_green",
+   "aliases": [
+    "chinese cabbage"
+   ]
+  },
+  {
+   "id": "x_cabbage",
+   "name": "Cabbage",
+   "latin": "Brassica oleracea",
+   "category": "leafy_green",
+   "aliases": []
+  },
+  {
+   "id": "x_broccoli",
+   "name": "Broccoli",
+   "latin": "Brassica oleracea",
+   "category": "leafy_green",
+   "aliases": []
+  },
+  {
+   "id": "x_cauliflower",
+   "name": "Cauliflower",
+   "latin": "Brassica oleracea",
+   "category": "leafy_green",
+   "aliases": []
+  },
+  {
+   "id": "x_brussels_sprouts",
+   "name": "Brussels sprouts",
+   "latin": "Brassica oleracea",
+   "category": "leafy_green",
+   "aliases": []
+  },
+  {
+   "id": "x_kohlrabi",
+   "name": "Kohlrabi",
+   "latin": "Brassica oleracea",
+   "category": "leafy_green",
+   "aliases": []
+  },
+  {
+   "id": "x_m_che",
+   "name": "Mâche",
+   "latin": "Valerianella locusta",
+   "category": "leafy_green",
+   "aliases": [
+    "corn salad",
+    "mache"
+   ]
+  },
+  {
+   "id": "x_endive",
+   "name": "Endive",
+   "latin": "Cichorium endivia",
+   "category": "leafy_green",
+   "aliases": [
+    "escarole",
+    "frisée"
+   ]
+  },
+  {
+   "id": "x_radicchio",
+   "name": "Radicchio",
+   "latin": "Cichorium intybus",
+   "category": "leafy_green",
+   "aliases": []
+  },
+  {
+   "id": "x_sorrel",
+   "name": "Sorrel",
+   "latin": "Rumex acetosa",
+   "category": "leafy_green",
+   "aliases": []
+  },
+  {
+   "id": "x_malabar_spinach",
+   "name": "Malabar spinach",
+   "latin": "Basella alba",
+   "category": "leafy_green",
+   "aliases": []
+  },
+  {
+   "id": "x_celery",
+   "name": "Celery",
+   "latin": "Apium graveolens",
+   "category": "leafy_green",
+   "aliases": []
+  },
+  {
+   "id": "x_carrot",
+   "name": "Carrot",
+   "latin": "Daucus carota",
+   "category": "root_veg",
+   "aliases": [
+    "carrots"
+   ]
+  },
+  {
+   "id": "x_beet",
+   "name": "Beet",
+   "latin": "Beta vulgaris",
+   "category": "root_veg",
+   "aliases": [
+    "beets",
+    "beetroot"
+   ]
+  },
+  {
+   "id": "x_turnip",
+   "name": "Turnip",
+   "latin": "Brassica rapa",
+   "category": "root_veg",
+   "aliases": [
+    "turnips"
+   ]
+  },
+  {
+   "id": "x_rutabaga",
+   "name": "Rutabaga",
+   "latin": "Brassica napus",
+   "category": "root_veg",
+   "aliases": [
+    "swede"
+   ]
+  },
+  {
+   "id": "x_parsnip",
+   "name": "Parsnip",
+   "latin": "Pastinaca sativa",
+   "category": "root_veg",
+   "aliases": []
+  },
+  {
+   "id": "x_potato",
+   "name": "Potato",
+   "latin": "Solanum tuberosum",
+   "category": "root_veg",
+   "aliases": [
+    "potatoes"
+   ]
+  },
+  {
+   "id": "x_sweet_potato",
+   "name": "Sweet potato",
+   "latin": "Ipomoea batatas",
+   "category": "root_veg",
+   "aliases": [
+    "yams"
+   ]
+  },
+  {
+   "id": "x_horseradish",
+   "name": "Horseradish",
+   "latin": "Armoracia rusticana",
+   "category": "root_veg",
+   "aliases": []
+  },
+  {
+   "id": "x_jerusalem_artichoke",
+   "name": "Jerusalem artichoke",
+   "latin": "Helianthus tuberosus",
+   "category": "root_veg",
+   "aliases": [
+    "sunchoke"
+   ]
+  },
+  {
+   "id": "x_celeriac",
+   "name": "Celeriac",
+   "latin": "Apium graveolens",
+   "category": "root_veg",
+   "aliases": []
+  },
+  {
+   "id": "x_daikon",
+   "name": "Daikon",
+   "latin": "Raphanus sativus",
+   "category": "root_veg",
+   "aliases": []
+  },
+  {
+   "id": "x_ginger",
+   "name": "Ginger",
+   "latin": "Zingiber officinale",
+   "category": "root_veg",
+   "aliases": []
+  },
+  {
+   "id": "x_turmeric",
+   "name": "Turmeric",
+   "latin": "Curcuma longa",
+   "category": "root_veg",
+   "aliases": []
+  },
+  {
+   "id": "x_onion",
+   "name": "Onion",
+   "latin": "Allium cepa",
+   "category": "bulb_edible",
+   "aliases": [
+    "onions",
+    "bulb onion"
+   ]
+  },
+  {
+   "id": "x_green_onion",
+   "name": "Green onion",
+   "latin": "Allium fistulosum",
+   "category": "bulb_edible",
+   "aliases": [
+    "scallions",
+    "spring onions"
+   ]
+  },
+  {
+   "id": "x_shallot",
+   "name": "Shallot",
+   "latin": "Allium cepa",
+   "category": "bulb_edible",
+   "aliases": [
+    "shallots"
+   ]
+  },
+  {
+   "id": "x_leek",
+   "name": "Leek",
+   "latin": "Allium ampeloprasum",
+   "category": "bulb_edible",
+   "aliases": [
+    "leeks"
+   ]
+  },
+  {
+   "id": "x_chives",
+   "name": "Chives",
+   "latin": "Allium schoenoprasum",
+   "category": "bulb_edible",
+   "aliases": []
+  },
+  {
+   "id": "x_garlic_chives",
+   "name": "Garlic chives",
+   "latin": "Allium tuberosum",
+   "category": "bulb_edible",
+   "aliases": []
+  },
+  {
+   "id": "x_parsley",
+   "name": "Parsley",
+   "latin": "Petroselinum crispum",
+   "category": "herb",
+   "aliases": []
+  },
+  {
+   "id": "x_cilantro",
+   "name": "Cilantro",
+   "latin": "Coriandrum sativum",
+   "category": "herb",
+   "aliases": [
+    "coriander"
+   ]
+  },
+  {
+   "id": "x_dill",
+   "name": "Dill",
+   "latin": "Anethum graveolens",
+   "category": "herb",
+   "aliases": []
+  },
+  {
+   "id": "x_rosemary",
+   "name": "Rosemary",
+   "latin": "Salvia rosmarinus",
+   "category": "herb",
+   "aliases": []
+  },
+  {
+   "id": "x_thyme",
+   "name": "Thyme",
+   "latin": "Thymus vulgaris",
+   "category": "herb",
+   "aliases": []
+  },
+  {
+   "id": "x_oregano",
+   "name": "Oregano",
+   "latin": "Origanum vulgare",
+   "category": "herb",
+   "aliases": []
+  },
+  {
+   "id": "x_sage",
+   "name": "Sage",
+   "latin": "Salvia officinalis",
+   "category": "herb",
+   "aliases": [
+    "culinary sage",
+    "garden sage"
+   ]
+  },
+  {
+   "id": "x_mint",
+   "name": "Mint",
+   "latin": "Mentha",
+   "category": "herb",
+   "aliases": [
+    "spearmint",
+    "peppermint"
+   ]
+  },
+  {
+   "id": "x_lemon_balm",
+   "name": "Lemon balm",
+   "latin": "Melissa officinalis",
+   "category": "herb",
+   "aliases": []
+  },
+  {
+   "id": "x_tarragon",
+   "name": "Tarragon",
+   "latin": "Artemisia dracunculus",
+   "category": "herb",
+   "aliases": []
+  },
+  {
+   "id": "x_marjoram",
+   "name": "Marjoram",
+   "latin": "Origanum majorana",
+   "category": "herb",
+   "aliases": []
+  },
+  {
+   "id": "x_fennel",
+   "name": "Fennel",
+   "latin": "Foeniculum vulgare",
+   "category": "herb",
+   "aliases": []
+  },
+  {
+   "id": "x_chamomile",
+   "name": "Chamomile",
+   "latin": "Matricaria chamomilla",
+   "category": "herb",
+   "aliases": []
+  },
+  {
+   "id": "x_lemongrass",
+   "name": "Lemongrass",
+   "latin": "Cymbopogon citratus",
+   "category": "herb",
+   "aliases": []
+  },
+  {
+   "id": "x_bay_laurel",
+   "name": "Bay laurel",
+   "latin": "Laurus nobilis",
+   "category": "herb",
+   "aliases": [
+    "bay leaf"
+   ]
+  },
+  {
+   "id": "x_stevia",
+   "name": "Stevia",
+   "latin": "Stevia rebaudiana",
+   "category": "herb",
+   "aliases": []
+  },
+  {
+   "id": "x_borage",
+   "name": "Borage",
+   "latin": "Borago officinalis",
+   "category": "herb",
+   "aliases": []
+  },
+  {
+   "id": "x_catnip",
+   "name": "Catnip",
+   "latin": "Nepeta cataria",
+   "category": "herb",
+   "aliases": []
+  },
+  {
+   "id": "x_lovage",
+   "name": "Lovage",
+   "latin": "Levisticum officinale",
+   "category": "herb",
+   "aliases": []
+  },
+  {
+   "id": "x_thai_basil",
+   "name": "Thai basil",
+   "latin": "Ocimum basilicum var. thyrsiflora",
+   "category": "herb",
+   "aliases": []
+  },
+  {
+   "id": "x_holy_basil",
+   "name": "Holy basil",
+   "latin": "Ocimum tenuiflorum",
+   "category": "herb",
+   "aliases": [
+    "tulsi"
+   ]
+  },
+  {
+   "id": "x_shiso",
+   "name": "Shiso",
+   "latin": "Perilla frutescens",
+   "category": "herb",
+   "aliases": [
+    "perilla"
+   ]
+  },
+  {
+   "id": "x_chervil",
+   "name": "Chervil",
+   "latin": "Anthriscus cerefolium",
+   "category": "herb",
+   "aliases": []
+  },
+  {
+   "id": "x_savory",
+   "name": "Savory",
+   "latin": "Satureja hortensis",
+   "category": "herb",
+   "aliases": [
+    "summer savory"
+   ]
+  },
+  {
+   "id": "x_strawberry",
+   "name": "Strawberry",
+   "latin": "Fragaria × ananassa",
+   "category": "fruit",
+   "aliases": [
+    "strawberries"
+   ]
+  },
+  {
+   "id": "x_blueberry",
+   "name": "Blueberry",
+   "latin": "Vaccinium corymbosum",
+   "category": "fruit",
+   "aliases": [
+    "blueberries"
+   ]
+  },
+  {
+   "id": "x_raspberry",
+   "name": "Raspberry",
+   "latin": "Rubus idaeus",
+   "category": "fruit",
+   "aliases": [
+    "raspberries"
+   ]
+  },
+  {
+   "id": "x_blackberry",
+   "name": "Blackberry",
+   "latin": "Rubus",
+   "category": "fruit",
+   "aliases": [
+    "blackberries"
+   ]
+  },
+  {
+   "id": "x_grape",
+   "name": "Grape",
+   "latin": "Vitis vinifera",
+   "category": "fruit",
+   "aliases": [
+    "grapes",
+    "grapevine"
+   ]
+  },
+  {
+   "id": "x_rhubarb",
+   "name": "Rhubarb",
+   "latin": "Rheum rhabarbarum",
+   "category": "fruit",
+   "aliases": []
+  },
+  {
+   "id": "x_asparagus",
+   "name": "Asparagus",
+   "latin": "Asparagus officinalis",
+   "category": "fruit",
+   "aliases": []
+  },
+  {
+   "id": "x_artichoke",
+   "name": "Artichoke",
+   "latin": "Cynara cardunculus",
+   "category": "fruit",
+   "aliases": []
+  },
+  {
+   "id": "x_apple_tree",
+   "name": "Apple tree",
+   "latin": "Malus domestica",
+   "category": "fruit",
+   "aliases": [
+    "apple"
+   ]
+  },
+  {
+   "id": "x_pear_tree",
+   "name": "Pear tree",
+   "latin": "Pyrus communis",
+   "category": "fruit",
+   "aliases": [
+    "pear"
+   ]
+  },
+  {
+   "id": "x_peach_tree",
+   "name": "Peach tree",
+   "latin": "Prunus persica",
+   "category": "fruit",
+   "aliases": [
+    "peach",
+    "nectarine"
+   ]
+  },
+  {
+   "id": "x_cherry_tree",
+   "name": "Cherry tree",
+   "latin": "Prunus avium",
+   "category": "fruit",
+   "aliases": [
+    "cherry"
+   ]
+  },
+  {
+   "id": "x_plum_tree",
+   "name": "Plum tree",
+   "latin": "Prunus domestica",
+   "category": "fruit",
+   "aliases": [
+    "plum"
+   ]
+  },
+  {
+   "id": "x_fig_tree",
+   "name": "Fig tree",
+   "latin": "Ficus carica",
+   "category": "fruit",
+   "aliases": [
+    "fig"
+   ]
+  },
+  {
+   "id": "x_lemon_tree",
+   "name": "Lemon tree",
+   "latin": "Citrus limon",
+   "category": "fruit",
+   "aliases": [
+    "lemon",
+    "citrus"
+   ]
+  },
+  {
+   "id": "x_lime_tree",
+   "name": "Lime tree",
+   "latin": "Citrus aurantiifolia",
+   "category": "fruit",
+   "aliases": [
+    "lime"
+   ]
+  },
+  {
+   "id": "x_orange_tree",
+   "name": "Orange tree",
+   "latin": "Citrus sinensis",
+   "category": "fruit",
+   "aliases": [
+    "orange"
+   ]
+  },
+  {
+   "id": "x_persimmon",
+   "name": "Persimmon",
+   "latin": "Diospyros kaki",
+   "category": "fruit",
+   "aliases": []
+  },
+  {
+   "id": "x_pawpaw",
+   "name": "Pawpaw",
+   "latin": "Asimina triloba",
+   "category": "fruit",
+   "aliases": []
+  },
+  {
+   "id": "x_elderberry",
+   "name": "Elderberry",
+   "latin": "Sambucus canadensis",
+   "category": "fruit",
+   "aliases": []
+  },
+  {
+   "id": "x_gooseberry",
+   "name": "Gooseberry",
+   "latin": "Ribes uva-crispa",
+   "category": "fruit",
+   "aliases": []
+  },
+  {
+   "id": "x_currant",
+   "name": "Currant",
+   "latin": "Ribes rubrum",
+   "category": "fruit",
+   "aliases": [
+    "red currant",
+    "black currant"
+   ]
+  },
+  {
+   "id": "x_kiwi",
+   "name": "Kiwi",
+   "latin": "Actinidia arguta",
+   "category": "fruit",
+   "aliases": [
+    "hardy kiwi"
+   ]
+  },
+  {
+   "id": "x_passionfruit",
+   "name": "Passionfruit",
+   "latin": "Passiflora edulis",
+   "category": "fruit",
+   "aliases": []
+  },
+  {
+   "id": "x_avocado_tree",
+   "name": "Avocado tree",
+   "latin": "Persea americana",
+   "category": "fruit",
+   "aliases": [
+    "avocado"
+   ]
+  },
+  {
+   "id": "x_pomegranate",
+   "name": "Pomegranate",
+   "latin": "Punica granatum",
+   "category": "fruit",
+   "aliases": []
+  },
+  {
+   "id": "x_olive_tree",
+   "name": "Olive tree",
+   "latin": "Olea europaea",
+   "category": "fruit",
+   "aliases": [
+    "olive"
+   ]
+  },
+  {
+   "id": "x_marigold",
+   "name": "Marigold",
+   "latin": "Tagetes",
+   "category": "annual_flower",
+   "aliases": [
+    "marigolds"
+   ]
+  },
+  {
+   "id": "x_petunia",
+   "name": "Petunia",
+   "latin": "Petunia × atkinsiana",
+   "category": "annual_flower",
+   "aliases": [
+    "petunias"
+   ]
+  },
+  {
+   "id": "x_impatiens",
+   "name": "Impatiens",
+   "latin": "Impatiens walleriana",
+   "category": "annual_flower",
+   "aliases": []
+  },
+  {
+   "id": "x_begonia",
+   "name": "Begonia",
+   "latin": "Begonia",
+   "category": "annual_flower",
+   "aliases": [
+    "begonias"
+   ]
+  },
+  {
+   "id": "x_geranium",
+   "name": "Geranium",
+   "latin": "Pelargonium",
+   "category": "annual_flower",
+   "aliases": [
+    "geraniums"
+   ]
+  },
+  {
+   "id": "x_snapdragon",
+   "name": "Snapdragon",
+   "latin": "Antirrhinum majus",
+   "category": "annual_flower",
+   "aliases": [
+    "snapdragons"
+   ]
+  },
+  {
+   "id": "x_nasturtium",
+   "name": "Nasturtium",
+   "latin": "Tropaeolum majus",
+   "category": "annual_flower",
+   "aliases": [
+    "nasturtiums"
+   ]
+  },
+  {
+   "id": "x_calendula",
+   "name": "Calendula",
+   "latin": "Calendula officinalis",
+   "category": "annual_flower",
+   "aliases": [
+    "pot marigold"
+   ]
+  },
+  {
+   "id": "x_sweet_alyssum",
+   "name": "Sweet alyssum",
+   "latin": "Lobularia maritima",
+   "category": "annual_flower",
+   "aliases": [
+    "alyssum"
+   ]
+  },
+  {
+   "id": "x_pansy",
+   "name": "Pansy",
+   "latin": "Viola × wittrockiana",
+   "category": "annual_flower",
+   "aliases": [
+    "pansies",
+    "violas"
+   ]
+  },
+  {
+   "id": "x_salvia_annual",
+   "name": "Salvia (annual)",
+   "latin": "Salvia splendens",
+   "category": "annual_flower",
+   "aliases": [
+    "scarlet sage"
+   ]
+  },
+  {
+   "id": "x_celosia",
+   "name": "Celosia",
+   "latin": "Celosia argentea",
+   "category": "annual_flower",
+   "aliases": [
+    "cockscomb"
+   ]
+  },
+  {
+   "id": "x_cleome",
+   "name": "Cleome",
+   "latin": "Cleome hassleriana",
+   "category": "annual_flower",
+   "aliases": [
+    "spider flower"
+   ]
+  },
+  {
+   "id": "x_lobelia",
+   "name": "Lobelia",
+   "latin": "Lobelia erinus",
+   "category": "annual_flower",
+   "aliases": []
+  },
+  {
+   "id": "x_verbena",
+   "name": "Verbena",
+   "latin": "Verbena × hybrida",
+   "category": "annual_flower",
+   "aliases": []
+  },
+  {
+   "id": "x_vinca",
+   "name": "Vinca",
+   "latin": "Catharanthus roseus",
+   "category": "annual_flower",
+   "aliases": [
+    "periwinkle"
+   ]
+  },
+  {
+   "id": "x_sweet_pea",
+   "name": "Sweet pea",
+   "latin": "Lathyrus odoratus",
+   "category": "annual_flower",
+   "aliases": [
+    "sweet peas"
+   ]
+  },
+  {
+   "id": "x_morning_glory",
+   "name": "Morning glory",
+   "latin": "Ipomoea purpurea",
+   "category": "annual_flower",
+   "aliases": []
+  },
+  {
+   "id": "x_moonflower",
+   "name": "Moonflower",
+   "latin": "Ipomoea alba",
+   "category": "annual_flower",
+   "aliases": []
+  },
+  {
+   "id": "x_larkspur",
+   "name": "Larkspur",
+   "latin": "Consolida ajacis",
+   "category": "annual_flower",
+   "aliases": []
+  },
+  {
+   "id": "x_bachelor_s_button",
+   "name": "Bachelor's button",
+   "latin": "Centaurea cyanus",
+   "category": "annual_flower",
+   "aliases": [
+    "cornflower"
+   ]
+  },
+  {
+   "id": "x_poppy",
+   "name": "Poppy",
+   "latin": "Papaver",
+   "category": "annual_flower",
+   "aliases": [
+    "poppies",
+    "california poppy"
+   ]
+  },
+  {
+   "id": "x_love_in_a_mist",
+   "name": "Love-in-a-mist",
+   "latin": "Nigella damascena",
+   "category": "annual_flower",
+   "aliases": [
+    "nigella"
+   ]
+  },
+  {
+   "id": "x_strawflower",
+   "name": "Strawflower",
+   "latin": "Xerochrysum bracteatum",
+   "category": "annual_flower",
+   "aliases": []
+  },
+  {
+   "id": "x_gomphrena",
+   "name": "Gomphrena",
+   "latin": "Gomphrena globosa",
+   "category": "annual_flower",
+   "aliases": [
+    "globe amaranth"
+   ]
+  },
+  {
+   "id": "x_amaranth",
+   "name": "Amaranth",
+   "latin": "Amaranthus caudatus",
+   "category": "annual_flower",
+   "aliases": [
+    "love-lies-bleeding"
+   ]
+  },
+  {
+   "id": "x_coleus",
+   "name": "Coleus",
+   "latin": "Coleus scutellarioides",
+   "category": "annual_flower",
+   "aliases": []
+  },
+  {
+   "id": "x_sweet_potato_vine",
+   "name": "Sweet potato vine",
+   "latin": "Ipomoea batatas",
+   "category": "annual_flower",
+   "aliases": []
+  },
+  {
+   "id": "x_dahlia",
+   "name": "Dahlia",
+   "latin": "Dahlia",
+   "category": "annual_flower",
+   "aliases": [
+    "dahlias"
+   ]
+  },
+  {
+   "id": "x_canna",
+   "name": "Canna",
+   "latin": "Canna",
+   "category": "annual_flower",
+   "aliases": [
+    "canna lily"
+   ]
+  },
+  {
+   "id": "x_lantana",
+   "name": "Lantana",
+   "latin": "Lantana camara",
+   "category": "annual_flower",
+   "aliases": []
+  },
+  {
+   "id": "x_calibrachoa",
+   "name": "Calibrachoa",
+   "latin": "Calibrachoa",
+   "category": "annual_flower",
+   "aliases": [
+    "million bells"
+   ]
+  },
+  {
+   "id": "x_portulaca_moss_rose",
+   "name": "Portulaca (moss rose)",
+   "latin": "Portulaca grandiflora",
+   "category": "annual_flower",
+   "aliases": [
+    "moss rose"
+   ]
+  },
+  {
+   "id": "x_daylily",
+   "name": "Daylily",
+   "latin": "Hemerocallis",
+   "category": "perennial_flower",
+   "aliases": [
+    "daylilies"
+   ]
+  },
+  {
+   "id": "x_peony",
+   "name": "Peony",
+   "latin": "Paeonia",
+   "category": "perennial_flower",
+   "aliases": [
+    "peonies"
+   ]
+  },
+  {
+   "id": "x_iris",
+   "name": "Iris",
+   "latin": "Iris",
+   "category": "perennial_flower",
+   "aliases": [
+    "irises",
+    "bearded iris"
+   ]
+  },
+  {
+   "id": "x_hydrangea",
+   "name": "Hydrangea",
+   "latin": "Hydrangea macrophylla",
+   "category": "perennial_flower",
+   "aliases": [
+    "hydrangeas"
+   ]
+  },
+  {
+   "id": "x_coreopsis",
+   "name": "Coreopsis",
+   "latin": "Coreopsis",
+   "category": "perennial_flower",
+   "aliases": [
+    "tickseed"
+   ]
+  },
+  {
+   "id": "x_catmint",
+   "name": "Catmint",
+   "latin": "Nepeta × faassenii",
+   "category": "perennial_flower",
+   "aliases": [
+    "nepeta"
+   ]
+  },
+  {
+   "id": "x_salvia_perennial",
+   "name": "Salvia (perennial)",
+   "latin": "Salvia nemorosa",
+   "category": "perennial_flower",
+   "aliases": [
+    "meadow sage"
+   ]
+  },
+  {
+   "id": "x_phlox",
+   "name": "Phlox",
+   "latin": "Phlox paniculata",
+   "category": "perennial_flower",
+   "aliases": [
+    "garden phlox",
+    "creeping phlox"
+   ]
+  },
+  {
+   "id": "x_shasta_daisy",
+   "name": "Shasta daisy",
+   "latin": "Leucanthemum × superbum",
+   "category": "perennial_flower",
+   "aliases": [
+    "daisy",
+    "daisies"
+   ]
+  },
+  {
+   "id": "x_columbine",
+   "name": "Columbine",
+   "latin": "Aquilegia",
+   "category": "perennial_flower",
+   "aliases": []
+  },
+  {
+   "id": "x_foxglove",
+   "name": "Foxglove",
+   "latin": "Digitalis purpurea",
+   "category": "perennial_flower",
+   "aliases": []
+  },
+  {
+   "id": "x_delphinium",
+   "name": "Delphinium",
+   "latin": "Delphinium",
+   "category": "perennial_flower",
+   "aliases": []
+  },
+  {
+   "id": "x_hollyhock",
+   "name": "Hollyhock",
+   "latin": "Alcea rosea",
+   "category": "perennial_flower",
+   "aliases": [
+    "hollyhocks"
+   ]
+  },
+  {
+   "id": "x_astilbe",
+   "name": "Astilbe",
+   "latin": "Astilbe",
+   "category": "perennial_flower",
+   "aliases": []
+  },
+  {
+   "id": "x_bleeding_heart",
+   "name": "Bleeding heart",
+   "latin": "Lamprocapnos spectabilis",
+   "category": "perennial_flower",
+   "aliases": []
+  },
+  {
+   "id": "x_coral_bells",
+   "name": "Coral bells",
+   "latin": "Heuchera",
+   "category": "perennial_flower",
+   "aliases": [
+    "heuchera"
+   ]
+  },
+  {
+   "id": "x_blanket_flower",
+   "name": "Blanket flower",
+   "latin": "Gaillardia",
+   "category": "perennial_flower",
+   "aliases": [
+    "gaillardia"
+   ]
+  },
+  {
+   "id": "x_liatris",
+   "name": "Liatris",
+   "latin": "Liatris spicata",
+   "category": "perennial_flower",
+   "aliases": [
+    "blazing star"
+   ]
+  },
+  {
+   "id": "x_joe_pye_weed",
+   "name": "Joe Pye weed",
+   "latin": "Eutrochium purpureum",
+   "category": "perennial_flower",
+   "aliases": []
+  },
+  {
+   "id": "x_goldenrod",
+   "name": "Goldenrod",
+   "latin": "Solidago",
+   "category": "perennial_flower",
+   "aliases": []
+  },
+  {
+   "id": "x_aster",
+   "name": "Aster",
+   "latin": "Symphyotrichum",
+   "category": "perennial_flower",
+   "aliases": [
+    "asters",
+    "new england aster"
+   ]
+  },
+  {
+   "id": "x_mountain_mint",
+   "name": "Mountain mint",
+   "latin": "Pycnanthemum",
+   "category": "perennial_flower",
+   "aliases": []
+  },
+  {
+   "id": "x_swamp_milkweed",
+   "name": "Swamp milkweed",
+   "latin": "Asclepias incarnata",
+   "category": "perennial_flower",
+   "aliases": [
+    "milkweed"
+   ]
+  },
+  {
+   "id": "x_common_milkweed",
+   "name": "Common milkweed",
+   "latin": "Asclepias syriaca",
+   "category": "perennial_flower",
+   "aliases": []
+  },
+  {
+   "id": "x_anise_hyssop",
+   "name": "Anise hyssop",
+   "latin": "Agastache foeniculum",
+   "category": "perennial_flower",
+   "aliases": [
+    "agastache"
+   ]
+  },
+  {
+   "id": "x_penstemon",
+   "name": "Penstemon",
+   "latin": "Penstemon",
+   "category": "perennial_flower",
+   "aliases": [
+    "beardtongue"
+   ]
+  },
+  {
+   "id": "x_baptisia",
+   "name": "Baptisia",
+   "latin": "Baptisia australis",
+   "category": "perennial_flower",
+   "aliases": [
+    "false indigo"
+   ]
+  },
+  {
+   "id": "x_mum",
+   "name": "Mum",
+   "latin": "Chrysanthemum",
+   "category": "perennial_flower",
+   "aliases": [
+    "mums",
+    "chrysanthemum"
+   ]
+  },
+  {
+   "id": "x_lupine",
+   "name": "Lupine",
+   "latin": "Lupinus",
+   "category": "perennial_flower",
+   "aliases": [
+    "lupines"
+   ]
+  },
+  {
+   "id": "x_hellebore",
+   "name": "Hellebore",
+   "latin": "Helleborus",
+   "category": "perennial_flower",
+   "aliases": [
+    "lenten rose"
+   ]
+  },
+  {
+   "id": "x_veronica",
+   "name": "Veronica",
+   "latin": "Veronica spicata",
+   "category": "perennial_flower",
+   "aliases": [
+    "speedwell"
+   ]
+  },
+  {
+   "id": "x_creeping_thyme",
+   "name": "Creeping thyme",
+   "latin": "Thymus serpyllum",
+   "category": "perennial_flower",
+   "aliases": []
+  },
+  {
+   "id": "x_lamb_s_ear",
+   "name": "Lamb's ear",
+   "latin": "Stachys byzantina",
+   "category": "perennial_flower",
+   "aliases": []
+  },
+  {
+   "id": "x_ornamental_onion",
+   "name": "Ornamental onion",
+   "latin": "Allium giganteum",
+   "category": "perennial_flower",
+   "aliases": [
+    "allium"
+   ]
+  },
+  {
+   "id": "x_gaura",
+   "name": "Gaura",
+   "latin": "Oenothera lindheimeri",
+   "category": "perennial_flower",
+   "aliases": [
+    "whirling butterflies"
+   ]
+  },
+  {
+   "id": "x_brown_eyed_susan",
+   "name": "Brown-eyed Susan",
+   "latin": "Rudbeckia triloba",
+   "category": "perennial_flower",
+   "aliases": []
+  },
+  {
+   "id": "x_cardinal_flower",
+   "name": "Cardinal flower",
+   "latin": "Lobelia cardinalis",
+   "category": "perennial_flower",
+   "aliases": []
+  },
+  {
+   "id": "x_wild_bergamot",
+   "name": "Wild bergamot",
+   "latin": "Monarda fistulosa",
+   "category": "perennial_flower",
+   "aliases": []
+  },
+  {
+   "id": "x_crocus",
+   "name": "Crocus",
+   "latin": "Crocus",
+   "category": "bulb_flower",
+   "aliases": [
+    "crocuses"
+   ]
+  },
+  {
+   "id": "x_hyacinth",
+   "name": "Hyacinth",
+   "latin": "Hyacinthus orientalis",
+   "category": "bulb_flower",
+   "aliases": [
+    "hyacinths"
+   ]
+  },
+  {
+   "id": "x_grape_hyacinth",
+   "name": "Grape hyacinth",
+   "latin": "Muscari",
+   "category": "bulb_flower",
+   "aliases": []
+  },
+  {
+   "id": "x_snowdrop",
+   "name": "Snowdrop",
+   "latin": "Galanthus",
+   "category": "bulb_flower",
+   "aliases": [
+    "snowdrops"
+   ]
+  },
+  {
+   "id": "x_lily",
+   "name": "Lily",
+   "latin": "Lilium",
+   "category": "bulb_flower",
+   "aliases": [
+    "lilies",
+    "asiatic lily",
+    "oriental lily"
+   ]
+  },
+  {
+   "id": "x_gladiolus",
+   "name": "Gladiolus",
+   "latin": "Gladiolus",
+   "category": "bulb_flower",
+   "aliases": [
+    "glads"
+   ]
+  },
+  {
+   "id": "x_freesia",
+   "name": "Freesia",
+   "latin": "Freesia",
+   "category": "bulb_flower",
+   "aliases": []
+  },
+  {
+   "id": "x_ranunculus",
+   "name": "Ranunculus",
+   "latin": "Ranunculus asiaticus",
+   "category": "bulb_flower",
+   "aliases": []
+  },
+  {
+   "id": "x_anemone",
+   "name": "Anemone",
+   "latin": "Anemone coronaria",
+   "category": "bulb_flower",
+   "aliases": []
+  },
+  {
+   "id": "x_caladium",
+   "name": "Caladium",
+   "latin": "Caladium",
+   "category": "bulb_flower",
+   "aliases": []
+  },
+  {
+   "id": "x_elephant_ear",
+   "name": "Elephant ear",
+   "latin": "Colocasia esculenta",
+   "category": "bulb_flower",
+   "aliases": [
+    "taro"
+   ]
+  },
+  {
+   "id": "x_rose",
+   "name": "Rose",
+   "latin": "Rosa",
+   "category": "shrub",
+   "aliases": [
+    "roses",
+    "knockout rose",
+    "climbing rose"
+   ]
+  },
+  {
+   "id": "x_boxwood",
+   "name": "Boxwood",
+   "latin": "Buxus",
+   "category": "shrub",
+   "aliases": [
+    "box"
+   ]
+  },
+  {
+   "id": "x_azalea",
+   "name": "Azalea",
+   "latin": "Rhododendron",
+   "category": "shrub",
+   "aliases": [
+    "azaleas"
+   ]
+  },
+  {
+   "id": "x_rhododendron",
+   "name": "Rhododendron",
+   "latin": "Rhododendron",
+   "category": "shrub",
+   "aliases": []
+  },
+  {
+   "id": "x_butterfly_bush",
+   "name": "Butterfly bush",
+   "latin": "Buddleja davidii",
+   "category": "shrub",
+   "aliases": [
+    "buddleia"
+   ]
+  },
+  {
+   "id": "x_lilac",
+   "name": "Lilac",
+   "latin": "Syringa vulgaris",
+   "category": "shrub",
+   "aliases": []
+  },
+  {
+   "id": "x_forsythia",
+   "name": "Forsythia",
+   "latin": "Forsythia",
+   "category": "shrub",
+   "aliases": []
+  },
+  {
+   "id": "x_spirea",
+   "name": "Spirea",
+   "latin": "Spiraea",
+   "category": "shrub",
+   "aliases": []
+  },
+  {
+   "id": "x_gardenia",
+   "name": "Gardenia",
+   "latin": "Gardenia jasminoides",
+   "category": "shrub",
+   "aliases": []
+  },
+  {
+   "id": "x_camellia",
+   "name": "Camellia",
+   "latin": "Camellia japonica",
+   "category": "shrub",
+   "aliases": []
+  },
+  {
+   "id": "x_holly",
+   "name": "Holly",
+   "latin": "Ilex",
+   "category": "shrub",
+   "aliases": [
+    "hollies"
+   ]
+  },
+  {
+   "id": "x_juniper",
+   "name": "Juniper",
+   "latin": "Juniperus",
+   "category": "shrub",
+   "aliases": []
+  },
+  {
+   "id": "x_viburnum",
+   "name": "Viburnum",
+   "latin": "Viburnum",
+   "category": "shrub",
+   "aliases": []
+  },
+  {
+   "id": "x_ninebark",
+   "name": "Ninebark",
+   "latin": "Physocarpus opulifolius",
+   "category": "shrub",
+   "aliases": []
+  },
+  {
+   "id": "x_weigela",
+   "name": "Weigela",
+   "latin": "Weigela florida",
+   "category": "shrub",
+   "aliases": []
+  },
+  {
+   "id": "x_rose_of_sharon",
+   "name": "Rose of Sharon",
+   "latin": "Hibiscus syriacus",
+   "category": "shrub",
+   "aliases": []
+  },
+  {
+   "id": "x_hibiscus",
+   "name": "Hibiscus",
+   "latin": "Hibiscus",
+   "category": "shrub",
+   "aliases": [
+    "tropical hibiscus"
+   ]
+  },
+  {
+   "id": "x_abelia",
+   "name": "Abelia",
+   "latin": "Abelia",
+   "category": "shrub",
+   "aliases": []
+  },
+  {
+   "id": "x_beautyberry",
+   "name": "Beautyberry",
+   "latin": "Callicarpa americana",
+   "category": "shrub",
+   "aliases": []
+  },
+  {
+   "id": "x_smoke_bush",
+   "name": "Smoke bush",
+   "latin": "Cotinus coggygria",
+   "category": "shrub",
+   "aliases": [
+    "smoketree"
+   ]
+  },
+  {
+   "id": "x_barberry",
+   "name": "Barberry",
+   "latin": "Berberis",
+   "category": "shrub",
+   "aliases": []
+  },
+  {
+   "id": "x_privet",
+   "name": "Privet",
+   "latin": "Ligustrum",
+   "category": "shrub",
+   "aliases": []
+  },
+  {
+   "id": "x_yew",
+   "name": "Yew",
+   "latin": "Taxus",
+   "category": "shrub",
+   "aliases": []
+  },
+  {
+   "id": "x_arborvitae",
+   "name": "Arborvitae",
+   "latin": "Thuja occidentalis",
+   "category": "shrub",
+   "aliases": []
+  },
+  {
+   "id": "x_japanese_maple",
+   "name": "Japanese maple",
+   "latin": "Acer palmatum",
+   "category": "tree",
+   "aliases": []
+  },
+  {
+   "id": "x_red_maple",
+   "name": "Red maple",
+   "latin": "Acer rubrum",
+   "category": "tree",
+   "aliases": [
+    "maple"
+   ]
+  },
+  {
+   "id": "x_oak",
+   "name": "Oak",
+   "latin": "Quercus",
+   "category": "tree",
+   "aliases": [
+    "oak tree"
+   ]
+  },
+  {
+   "id": "x_dogwood",
+   "name": "Dogwood",
+   "latin": "Cornus florida",
+   "category": "tree",
+   "aliases": []
+  },
+  {
+   "id": "x_redbud",
+   "name": "Redbud",
+   "latin": "Cercis canadensis",
+   "category": "tree",
+   "aliases": []
+  },
+  {
+   "id": "x_magnolia",
+   "name": "Magnolia",
+   "latin": "Magnolia",
+   "category": "tree",
+   "aliases": []
+  },
+  {
+   "id": "x_crape_myrtle",
+   "name": "Crape myrtle",
+   "latin": "Lagerstroemia",
+   "category": "tree",
+   "aliases": [
+    "crepe myrtle"
+   ]
+  },
+  {
+   "id": "x_birch",
+   "name": "Birch",
+   "latin": "Betula",
+   "category": "tree",
+   "aliases": []
+  },
+  {
+   "id": "x_serviceberry",
+   "name": "Serviceberry",
+   "latin": "Amelanchier",
+   "category": "tree",
+   "aliases": []
+  },
+  {
+   "id": "x_river_birch",
+   "name": "River birch",
+   "latin": "Betula nigra",
+   "category": "tree",
+   "aliases": []
+  },
+  {
+   "id": "x_pine",
+   "name": "Pine",
+   "latin": "Pinus",
+   "category": "tree",
+   "aliases": [
+    "pine tree"
+   ]
+  },
+  {
+   "id": "x_spruce",
+   "name": "Spruce",
+   "latin": "Picea",
+   "category": "tree",
+   "aliases": []
+  },
+  {
+   "id": "x_palm",
+   "name": "Palm",
+   "latin": "Arecaceae",
+   "category": "tree",
+   "aliases": [
+    "palm tree"
+   ]
+  },
+  {
+   "id": "x_clematis",
+   "name": "Clematis",
+   "latin": "Clematis",
+   "category": "vine",
+   "aliases": []
+  },
+  {
+   "id": "x_wisteria",
+   "name": "Wisteria",
+   "latin": "Wisteria",
+   "category": "vine",
+   "aliases": []
+  },
+  {
+   "id": "x_honeysuckle",
+   "name": "Honeysuckle",
+   "latin": "Lonicera",
+   "category": "vine",
+   "aliases": [
+    "coral honeysuckle"
+   ]
+  },
+  {
+   "id": "x_climbing_hydrangea",
+   "name": "Climbing hydrangea",
+   "latin": "Hydrangea anomala",
+   "category": "vine",
+   "aliases": []
+  },
+  {
+   "id": "x_trumpet_vine",
+   "name": "Trumpet vine",
+   "latin": "Campsis radicans",
+   "category": "vine",
+   "aliases": []
+  },
+  {
+   "id": "x_passionflower",
+   "name": "Passionflower",
+   "latin": "Passiflora incarnata",
+   "category": "vine",
+   "aliases": [
+    "maypop"
+   ]
+  },
+  {
+   "id": "x_jasmine",
+   "name": "Jasmine",
+   "latin": "Jasminum",
+   "category": "vine",
+   "aliases": [
+    "star jasmine"
+   ]
+  },
+  {
+   "id": "x_bougainvillea",
+   "name": "Bougainvillea",
+   "latin": "Bougainvillea",
+   "category": "vine",
+   "aliases": []
+  },
+  {
+   "id": "x_hops",
+   "name": "Hops",
+   "latin": "Humulus lupulus",
+   "category": "vine",
+   "aliases": []
+  },
+  {
+   "id": "x_ivy",
+   "name": "Ivy",
+   "latin": "Hedera helix",
+   "category": "vine",
+   "aliases": [
+    "english ivy"
+   ]
+  },
+  {
+   "id": "x_lawn_grass",
+   "name": "Lawn grass",
+   "latin": "Poaceae",
+   "category": "grass",
+   "aliases": [
+    "lawn",
+    "turf",
+    "grass"
+   ]
+  },
+  {
+   "id": "x_ornamental_grass",
+   "name": "Ornamental grass",
+   "latin": "Poaceae",
+   "category": "grass",
+   "aliases": [
+    "grasses"
+   ]
+  },
+  {
+   "id": "x_little_bluestem",
+   "name": "Little bluestem",
+   "latin": "Schizachyrium scoparium",
+   "category": "grass",
+   "aliases": []
+  },
+  {
+   "id": "x_switchgrass",
+   "name": "Switchgrass",
+   "latin": "Panicum virgatum",
+   "category": "grass",
+   "aliases": []
+  },
+  {
+   "id": "x_fountain_grass",
+   "name": "Fountain grass",
+   "latin": "Pennisetum",
+   "category": "grass",
+   "aliases": []
+  },
+  {
+   "id": "x_feather_reed_grass",
+   "name": "Feather reed grass",
+   "latin": "Calamagrostis × acutiflora",
+   "category": "grass",
+   "aliases": []
+  },
+  {
+   "id": "x_pampas_grass",
+   "name": "Pampas grass",
+   "latin": "Cortaderia selloana",
+   "category": "grass",
+   "aliases": []
+  },
+  {
+   "id": "x_bamboo",
+   "name": "Bamboo",
+   "latin": "Bambusoideae",
+   "category": "grass",
+   "aliases": []
+  },
+  {
+   "id": "x_fern",
+   "name": "Fern",
+   "latin": "Polypodiopsida",
+   "category": "foliage",
+   "aliases": [
+    "ferns"
+   ]
+  },
+  {
+   "id": "x_lungwort",
+   "name": "Lungwort",
+   "latin": "Pulmonaria",
+   "category": "foliage",
+   "aliases": []
+  },
+  {
+   "id": "x_japanese_forest_grass",
+   "name": "Japanese forest grass",
+   "latin": "Hakonechloa macra",
+   "category": "foliage",
+   "aliases": []
+  },
+  {
+   "id": "x_dusty_miller",
+   "name": "Dusty miller",
+   "latin": "Jacobaea maritima",
+   "category": "foliage",
+   "aliases": []
+  },
+  {
+   "id": "x_ajuga",
+   "name": "Ajuga",
+   "latin": "Ajuga reptans",
+   "category": "foliage",
+   "aliases": [
+    "bugleweed"
+   ]
+  },
+  {
+   "id": "x_pachysandra",
+   "name": "Pachysandra",
+   "latin": "Pachysandra terminalis",
+   "category": "foliage",
+   "aliases": []
+  },
+  {
+   "id": "x_liriope",
+   "name": "Liriope",
+   "latin": "Liriope muscari",
+   "category": "foliage",
+   "aliases": [
+    "lilyturf"
+   ]
+  },
+  {
+   "id": "x_creeping_jenny",
+   "name": "Creeping jenny",
+   "latin": "Lysimachia nummularia",
+   "category": "foliage",
+   "aliases": []
+  },
+  {
+   "id": "x_sweet_woodruff",
+   "name": "Sweet woodruff",
+   "latin": "Galium odoratum",
+   "category": "foliage",
+   "aliases": []
+  },
+  {
+   "id": "x_vinca_minor",
+   "name": "Vinca minor",
+   "latin": "Vinca minor",
+   "category": "foliage",
+   "aliases": [
+    "periwinkle groundcover"
+   ]
+  },
+  {
+   "id": "x_clover",
+   "name": "Clover",
+   "latin": "Trifolium",
+   "category": "foliage",
+   "aliases": [
+    "white clover"
+   ]
+  },
+  {
+   "id": "x_aloe",
+   "name": "Aloe",
+   "latin": "Aloe vera",
+   "category": "succulent",
+   "aliases": []
+  },
+  {
+   "id": "x_agave",
+   "name": "Agave",
+   "latin": "Agave",
+   "category": "succulent",
+   "aliases": []
+  },
+  {
+   "id": "x_hens_and_chicks",
+   "name": "Hens and chicks",
+   "latin": "Sempervivum",
+   "category": "succulent",
+   "aliases": []
+  },
+  {
+   "id": "x_yucca",
+   "name": "Yucca",
+   "latin": "Yucca filamentosa",
+   "category": "succulent",
+   "aliases": []
+  },
+  {
+   "id": "x_ice_plant",
+   "name": "Ice plant",
+   "latin": "Delosperma",
+   "category": "succulent",
+   "aliases": []
+  },
+  {
+   "id": "x_prickly_pear",
+   "name": "Prickly pear",
+   "latin": "Opuntia",
+   "category": "succulent",
+   "aliases": [
+    "cactus"
+   ]
+  },
+  {
+   "id": "x_stonecrop",
+   "name": "Stonecrop",
+   "latin": "Sedum",
+   "category": "succulent",
+   "aliases": [
+    "sedum"
+   ]
+  },
+  {
+   "id": "x_jade_plant",
+   "name": "Jade plant",
+   "latin": "Crassula ovata",
+   "category": "succulent",
+   "aliases": []
+  },
+  {
+   "id": "x_echeveria",
+   "name": "Echeveria",
+   "latin": "Echeveria",
+   "category": "succulent",
+   "aliases": []
+  }
+ ]
+}

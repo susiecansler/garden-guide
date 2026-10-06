@@ -10,6 +10,7 @@
  */
 
 import plantsData from "@/data/plants.json";
+import gardenPlantsData from "@/data/garden-plants.json";
 import weedsData from "@/data/weeds.json";
 import { addDays, daysBetween, formatDate } from "./garden-clock";
 import type {
@@ -28,6 +29,16 @@ import type {
 // types.ts. The data is hand-entered and unvalidated either way - see data/plants.json.
 const PLANTS = plantsData.plants as unknown as Plant[];
 const WEEDS = weedsData.weeds as unknown as Weed[];
+
+/** Everyday plants people may already grow. Never recommended; they inform the variety nudge. */
+const GARDEN_PLANTS = gardenPlantsData.plants as Array<{
+  id: string;
+  name: string;
+  latin: string;
+  category: string;
+  aliases: string[];
+}>;
+const CORE_ALIASES = gardenPlantsData.core_aliases as Record<string, string[]>;
 
 /** How far ahead we'll surface a not-yet-open planting window. */
 const HORIZON_DAYS = 45;
@@ -282,7 +293,7 @@ export function recommendPlants(
   const goal = GOALS[goalKey];
   const { weights } = goal;
   const existingCats = new Set(
-    PLANTS.filter((p) => existing.includes(p.id)).map((p) => p.category),
+    [...PLANTS, ...GARDEN_PLANTS].filter((p) => existing.includes(p.id)).map((p) => p.category),
   );
 
   const scored: Recommendation[] = [];
@@ -307,6 +318,8 @@ export function recommendPlants(
 
     const verb = METHOD_VERBS[win.method] ?? "Plant";
     scored.push({
+      id: plant.id,
+      name: plant.name,
       what: `${verb} ${plant.name}`,
       when: describeWhen(win, clock),
       why: plant.why,
@@ -315,6 +328,7 @@ export function recommendPlants(
       score: total,
       status: win.status,
       category: plant.category,
+      latin: plant.scientific_name,
       notes,
     });
   }
@@ -377,6 +391,8 @@ export function recommendWeedActions(
       if (w.method_type === "chemical") notes.push(LABEL_NOTE);
 
       recs.push({
+        id: weed.id,
+        name: weed.name,
         what: `${weed.name}: ${w.label.toLowerCase()}`,
         when,
         why: weed.key_fact,
@@ -385,6 +401,7 @@ export function recommendWeedActions(
         score: w.effectiveness,
         status: "open",
         category: weed.type,
+        latin: weed.scientific_name,
         notes,
       });
     } else if (upcoming.length > 0) {
@@ -402,6 +419,13 @@ export function recommendWeedActions(
 }
 
 /** Plant ids the UI can offer for the "what are you already growing?" field. */
-export const PLANT_OPTIONS = PLANTS.map((p) => ({ id: p.id, name: p.name })).sort((a, b) =>
-  a.name.localeCompare(b.name),
-);
+/** Everything the "already growing" search can match: recommendable plants plus everyday ones. */
+export const PLANT_OPTIONS = [
+  ...PLANTS.map((p) => ({
+    id: p.id,
+    name: p.name,
+    latin: p.scientific_name,
+    aliases: CORE_ALIASES[p.id] ?? [],
+  })),
+  ...GARDEN_PLANTS.map(({ id, name, latin, aliases }) => ({ id, name, latin, aliases })),
+].sort((a, b) => a.name.localeCompare(b.name));

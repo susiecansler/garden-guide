@@ -67,6 +67,10 @@ export interface GardenClock {
 }
 
 export interface Recommendation {
+  /** Plant or weed id; also the photo filename in public/plants. */
+  id: string;
+  /** Plain plant or weed name, for photo alt text. */
+  name: string;
   what: string;
   when: string;
   why: string;
@@ -75,6 +79,8 @@ export interface Recommendation {
   score: number;
   status: "open" | "soon";
   category: string;
+  /** Scientific name, shown as field-guide metadata. */
+  latin: string;
   notes: string[];
 }
 
